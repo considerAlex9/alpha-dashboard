@@ -1,95 +1,7 @@
 {
- "captured_at": "2026-11-27T19:06:40.582601+09:00",
+ "captured_at": "2026-11-30T08:07:02.615568+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "USD|Core Retail Sales m/m|2026-11-17",
-   "time": "2026-11-17T22:30:00+09:00",
-   "country": "미국",
-   "title": "근원 소매판매 (전월 대비)",
-   "title_en": "Core Retail Sales m/m",
-   "impact": "높음",
-   "forecast": "0.4%",
-   "previous": "0.9%",
-   "actual": ""
-  },
-  {
-   "key": "USD|Retail Sales m/m|2026-11-17",
-   "time": "2026-11-17T22:30:00+09:00",
-   "country": "미국",
-   "title": "소매판매 (전월 대비)",
-   "title_en": "Retail Sales m/m",
-   "impact": "높음",
-   "forecast": "0.1%",
-   "previous": "0.8%",
-   "actual": ""
-  },
-  {
-   "key": "GBP|CPI y/y|2026-11-18",
-   "time": "2026-11-18T16:00:00+09:00",
-   "country": "영국",
-   "title": "소비자물가 (전년 대비)",
-   "title_en": "CPI y/y",
-   "impact": "높음",
-   "forecast": "3.6%",
-   "previous": "3.5%",
-   "actual": ""
-  },
-  {
-   "key": "GBP|BOE Gov Bailey Speaks|2026-11-18",
-   "time": "2026-11-18T16:30:00+09:00",
-   "country": "영국",
-   "title": "영란은행 총재 베일리 발언",
-   "title_en": "BOE Gov Bailey Speaks",
-   "impact": "높음",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
-  {
-   "key": "GBP|BOE Gov Bailey Speaks|2026-11-19",
-   "time": "2026-11-19T00:00:00+09:00",
-   "country": "영국",
-   "title": "영란은행 총재 베일리 발언",
-   "title_en": "BOE Gov Bailey Speaks",
-   "impact": "높음",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
-  {
-   "key": "USD|FOMC Meeting Minutes|2026-11-19",
-   "time": "2026-11-19T04:00:00+09:00",
-   "country": "미국",
-   "title": "FOMC 의사록 공개",
-   "title_en": "FOMC Meeting Minutes",
-   "impact": "높음",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
-  {
-   "key": "USD|Philly Fed Manufacturing Index|2026-11-19",
-   "time": "2026-11-19T22:30:00+09:00",
-   "country": "미국",
-   "title": "필라델피아 제조업 지수",
-   "title_en": "Philly Fed Manufacturing Index",
-   "impact": "보통",
-   "forecast": "20.6",
-   "previous": "20.9",
-   "actual": ""
-  },
-  {
-   "key": "USD|Unemployment Claims|2026-11-19",
-   "time": "2026-11-19T22:30:00+09:00",
-   "country": "미국",
-   "title": "주간 신규 실업수당 청구",
-   "title_en": "Unemployment Claims",
-   "impact": "보통",
-   "forecast": "198K",
-   "previous": "200K",
-   "actual": ""
-  },
   {
    "key": "USD|FOMC Member Waller Speaks|2026-11-20",
    "time": "2026-11-20T22:25:00+09:00",
@@ -220,6 +132,105 @@
    "impact": "휴일",
    "forecast": "",
    "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "JPY|BOJ Gov Ueda Speaks|2026-11-30",
+   "time": "2026-11-30T10:05:00+09:00",
+   "country": "일본",
+   "title": "일본은행 총재 우에다 발언",
+   "title_en": "BOJ Gov Ueda Speaks",
+   "impact": "높음",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "USD|ISM Manufacturing PMI|2026-12-02",
+   "time": "2026-12-02T00:00:00+09:00",
+   "country": "미국",
+   "title": "ISM 제조업 지수",
+   "title_en": "ISM Manufacturing PMI",
+   "impact": "보통",
+   "forecast": "55.2",
+   "previous": "55.5",
+   "actual": ""
+  },
+  {
+   "key": "USD|JOLTS Job Openings|2026-12-02",
+   "time": "2026-12-02T00:00:00+09:00",
+   "country": "미국",
+   "title": "JOLTS 구인 건수",
+   "title_en": "JOLTS Job Openings",
+   "impact": "보통",
+   "forecast": "7.49M",
+   "previous": "7.52M",
+   "actual": ""
+  },
+  {
+   "key": "USD|ISM Services PMI|2026-12-04",
+   "time": "2026-12-04T00:00:00+09:00",
+   "country": "미국",
+   "title": "ISM 서비스업 지수",
+   "title_en": "ISM Services PMI",
+   "impact": "보통",
+   "forecast": "54.6",
+   "previous": "54.5",
+   "actual": ""
+  },
+  {
+   "key": "USD|Average Hourly Earnings m/m|2026-12-04",
+   "time": "2026-12-04T22:30:00+09:00",
+   "country": "미국",
+   "title": "시간당 임금 (전월 대비)",
+   "title_en": "Average Hourly Earnings m/m",
+   "impact": "높음",
+   "forecast": "0.3%",
+   "previous": "0.4%",
+   "actual": ""
+  },
+  {
+   "key": "USD|Non-Farm Employment Change|2026-12-04",
+   "time": "2026-12-04T22:30:00+09:00",
+   "country": "미국",
+   "title": "비농업 고용",
+   "title_en": "Non-Farm Employment Change",
+   "impact": "높음",
+   "forecast": "92K",
+   "previous": "165K",
+   "actual": ""
+  },
+  {
+   "key": "USD|Unemployment Rate|2026-12-04",
+   "time": "2026-12-04T22:30:00+09:00",
+   "country": "미국",
+   "title": "실업률",
+   "title_en": "Unemployment Rate",
+   "impact": "높음",
+   "forecast": "4.1%",
+   "previous": "4.1%",
+   "actual": ""
+  },
+  {
+   "key": "USD|Prelim UoM Consumer Sentiment|2026-12-05",
+   "time": "2026-12-05T00:00:00+09:00",
+   "country": "미국",
+   "title": "미시간대 소비자심리 (예비)",
+   "title_en": "Prelim UoM Consumer Sentiment",
+   "impact": "보통",
+   "forecast": "53.1",
+   "previous": "51.0",
+   "actual": ""
+  },
+  {
+   "key": "USD|Prelim UoM Inflation Expectations|2026-12-05",
+   "time": "2026-12-05T00:00:00+09:00",
+   "country": "미국",
+   "title": "미시간대 기대인플레이션 (예비)",
+   "title_en": "Prelim UoM Inflation Expectations",
+   "impact": "보통",
+   "forecast": "",
+   "previous": "4.3%",
    "actual": ""
   }
  ]

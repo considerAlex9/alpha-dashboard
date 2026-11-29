@@ -1,7 +1,31 @@
 {
- "captured_at": "2026-11-27T19:05:52.914757+09:00",
+ "captured_at": "2026-11-30T08:06:18.653506+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "문종근",
+   "rcept_no": "20261130000003"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "오승재",
+   "rcept_no": "20261130000001"
+  },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
@@ -73,6 +97,18 @@
    "date": "2026-11-27",
    "filer": "DL이앤씨",
    "rcept_no": "20261127800183"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "최진걸",
+   "rcept_no": "20261127002033"
   },
   {
    "code": "005935",
@@ -8233,174 +8269,6 @@
    "date": "2026-10-01",
    "filer": "하나금융지주",
    "rcept_no": "20261001000085"
-  },
-  {
-   "code": "267260",
-   "name": "HD현대일렉트릭",
-   "side": "short",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-30",
-   "filer": "HD현대일렉트릭",
-   "rcept_no": "20260930801077"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "단일판매ㆍ공급계약체결",
-   "category": "계약·수주",
-   "important": true,
-   "correction": false,
-   "date": "2026-09-30",
-   "filer": "현대로템",
-   "rcept_no": "20260930800644"
-  },
-  {
-   "code": "010060",
-   "name": "OCI홀딩스",
-   "side": "long",
-   "title": "[기재정정]유형자산취득결정(종속회사의주요경영사항)",
-   "category": "기타",
-   "important": false,
-   "correction": true,
-   "date": "2026-09-30",
-   "filer": "OCI홀딩스",
-   "rcept_no": "20260930800489"
-  },
-  {
-   "code": "041830",
-   "name": "인바디",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-30",
-   "filer": "김도성",
-   "rcept_no": "20260930000360"
-  },
-  {
-   "code": "010060",
-   "name": "OCI홀딩스",
-   "side": "long",
-   "title": "주요사항보고서(영업정지)(자회사의 주요경영사항)",
-   "category": "거래정지·관리",
-   "important": true,
-   "correction": false,
-   "date": "2026-09-29",
-   "filer": "OCI홀딩스",
-   "rcept_no": "20260929800197"
-  },
-  {
-   "code": "192650",
-   "name": "드림텍",
-   "side": "long",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-29",
-   "filer": "드림텍",
-   "rcept_no": "20260929800154"
-  },
-  {
-   "code": "375500",
-   "name": "DL이앤씨",
-   "side": "short",
-   "title": "기타경영사항(자율공시)",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-29",
-   "filer": "DL이앤씨",
-   "rcept_no": "20260929800152"
-  },
-  {
-   "code": "042660",
-   "name": "한화오션",
-   "side": "short",
-   "title": "특수관계인과의내부거래",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-29",
-   "filer": "한화오션",
-   "rcept_no": "20260929000302"
-  },
-  {
-   "code": "095340",
-   "name": "ISC",
-   "side": "short",
-   "title": "타법인주식및출자증권취득결정",
-   "category": "합병·분할",
-   "important": true,
-   "correction": false,
-   "date": "2026-09-28",
-   "filer": "ISC",
-   "rcept_no": "20260928900382"
-  },
-  {
-   "code": "042660",
-   "name": "한화오션",
-   "side": "short",
-   "title": "단일판매ㆍ공급계약체결",
-   "category": "계약·수주",
-   "important": true,
-   "correction": false,
-   "date": "2026-09-28",
-   "filer": "한화오션",
-   "rcept_no": "20260928800496"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "기타안내사항(안내공시)",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-28",
-   "filer": "KB금융",
-   "rcept_no": "20260928800208"
-  },
-  {
-   "code": "042660",
-   "name": "한화오션",
-   "side": "short",
-   "title": "주요사항보고서(자기주식취득결정)",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-28",
-   "filer": "한화오션",
-   "rcept_no": "20260928000252"
-  },
-  {
-   "code": "042660",
-   "name": "한화오션",
-   "side": "short",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-28",
-   "filer": "한화오션",
-   "rcept_no": "20260928000249"
-  },
-  {
-   "code": "042660",
-   "name": "한화오션",
-   "side": "short",
-   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-09-28",
-   "filer": "한화오션",
-   "rcept_no": "20260928000243"
   }
  ]
 }
