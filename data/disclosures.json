@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-11-30T16:06:35.830758+09:00",
+ "captured_at": "2026-11-30T16:12:18.078791+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "side": "long",
+   "title": "최대주주등소유주식변동신고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "삼성바이오로직스",
+   "rcept_no": "20261130800845"
+  },
   {
    "code": "051600",
    "name": "한전KPS",
@@ -25,6 +37,18 @@
    "date": "2026-11-30",
    "filer": "DL이앤씨",
    "rcept_no": "20261130800288"
+  },
+  {
+   "code": "440110",
+   "name": "파두",
+   "side": "long",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "J.P.MORGANSECURITIESPLC",
+   "rcept_no": "20261130001520"
   },
   {
    "code": "039490",
