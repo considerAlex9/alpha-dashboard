@@ -250,8 +250,13 @@ def _naver_group(kind, no):
         page += 1
 
 
-def theme_board(safe, kospi_bars):
-    """테마별(네이버 업종·테마 묶음) 전체 종목의 오늘 등락 — 시총 가중 평균, 상승·하락 개수, 많이 오른·내린 대표 종목"""
+def market_value(kis):
+    """오늘 코스피+코스닥 거래대금(원) — 한국투자증권 업종 현재가"""
+    return kis.index_price("0001")["value"] + kis.index_price("1001")["value"]
+
+
+def theme_board(safe, kospi_bars, kis=None):
+    """테마별(네이버 업종·테마 묶음) 전체 종목의 오늘 등락 — 시총 가중 평균, 상승·하락 개수, 많이 오른·내린 대표 종목, 거래대금 비중"""
     T = json.loads((Path(__file__).resolve().parent / "market_themes.json").read_text(encoding="utf-8"))
     T = {t: m for t, m in T.items() if not t.startswith("_")}
     groups = {(("industry" if k.startswith("업종") else "theme"), k.split()[-1]) for m in T.values() for k in m}
@@ -274,14 +279,83 @@ def theme_board(safe, kospi_bars):
         liquid = [r for r in st if r["tv"] >= MIN_REP_VALUE] or st
         ups = sorted([r for r in liquid if r["chg1"] > 0], key=lambda r: -r["chg1"])[:2]
         downs = sorted([r for r in liquid if r["chg1"] < 0], key=lambda r: r["chg1"])[:2]
-        rows.append({"theme": t, "groups": list(m.values()), "n": len(st),
+        rows.append({"theme": t, "groups": list(m.values()), "n": len(st), "tv": sum(r["tv"] for r in st),
                      "chg1": round(sum(r["chg1"] * r["mcap"] for r in st) / w if w else sum(r["chg1"] for r in st) / len(st), 4),
                      "up": sum(r["chg1"] > 0 for r in st), "down": sum(r["chg1"] < 0 for r in st),
                      "flat": sum(r["chg1"] == 0 for r in st),
                      "stocks": [{k: r[k] for k in ("code", "name", "chg1")} for r in ups + downs[::-1]],
                      "codes": [r["code"] for r in sorted(st, key=lambda r: -r["mcap"])]})
-    return {"date": kospi_bars[-1][0] if kospi_bars else None, "source": "네이버 증권 업종·테마 분류",
-            "rows": sorted(rows, key=lambda r: -r["chg1"])}
+    mv = safe("시장 거래대금", lambda: market_value(kis)) if kis else None
+    if mv:
+        for r in rows:
+            r["share"] = round(r["tv"] / mv, 5)
+    out = {"date": kospi_bars[-1][0] if kospi_bars else None, "source": "네이버 증권 업종·테마 분류", "market_tv": mv,
+           "rows": sorted(rows, key=lambda r: -r["chg1"])}
+    theme_history(out)
+    used = {k.split()[-1] for m in T.values() for k in m if k.startswith("테마")}
+    out["hot"] = safe("오늘 뜬 테마", lambda: hot_themes(safe, used))
+    return out
+
+
+# ---------------- 거래대금 쏠림: 테마별 하루 거래대금 비중을 쌓아 평소(최근 20거래일)와 비교 ----------------
+THEME_HIST = Path(__file__).resolve().parent / "data" / "theme_hist.json"
+HIST_KEEP, BASE_DAYS, BASE_MIN = 60, 20, 5
+
+
+def theme_history(board):
+    """오늘 테마별 거래대금 비중을 기록하고, 각 행에 평소 비중(base)·배수(ratio)를 붙인다"""
+    if not board.get("date") or not board.get("market_tv"):
+        return
+    try:
+        H = json.loads(THEME_HIST.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        H = {}
+    day = board["date"]
+    H[day] = {r["theme"]: {"share": r["share"], "chg1": r["chg1"]} for r in board["rows"] if r.get("share") is not None}
+    H = {d: H[d] for d in sorted(H)[-HIST_KEEP:]}
+    THEME_HIST.write_text(json.dumps(H, ensure_ascii=False, indent=1), encoding="utf-8")
+    past = [H[d] for d in sorted(H) if d < day][-BASE_DAYS:]
+    for r in board["rows"]:
+        xs = [h[r["theme"]]["share"] for h in past if r["theme"] in h]
+        if len(xs) >= BASE_MIN and r.get("share") is not None:
+            r["base"] = round(sum(xs) / len(xs), 5)
+            r["ratio"] = round(r["share"] / r["base"], 2) if r["base"] else None
+    board["hist_days"] = len(past)
+
+
+# ---------------- 오늘 뜬 테마: 고정 테마 밖에서 크게 움직인 네이버 테마 ----------------
+HOT_SKIP = re.compile(r"SPAC|신규상장|밸류업|코리아 밸류업|S7")
+
+
+def hot_themes(safe, used, k=5):
+    groups = []
+    for page in range(1, 5):
+        try:                                    # 마지막 쪽 다음은 404 — 거기서 멈춤
+            g = _get(f"https://m.stock.naver.com/api/stocks/theme?page={page}&pageSize=100", tries=1 if page > 1 else 3)
+        except Exception:  # noqa: BLE001
+            g = {}
+        if not g.get("groups"):
+            break
+        groups += g["groups"]
+    groups = list({str(x["no"]): x for x in groups if x.get("totalCount", 0) >= 5 and str(x["no"]) not in used
+                   and not HOT_SKIP.search(x.get("name", ""))}.values())
+    groups.sort(key=lambda x: -_num(x["changeRate"]))
+    pick = [("up", x) for x in groups[:k] if _num(x["changeRate"]) >= 0.5] +            [("down", x) for x in groups[::-1][:k] if _num(x["changeRate"]) <= -0.5]   # ±0.5% 안쪽은 '뜬' 게 아니라 뺌
+
+    def one(item):
+        side, x = item
+        st = [m for m in (safe(f"네이버 테마 {x['no']}", lambda: _naver_group("theme", x["no"])) or [])
+              if m.get("stockEndType") == "stock" and not PREF.search(m.get("stockName", ""))]
+        rows = [{"code": m["itemCode"], "name": m["stockName"], "chg1": round(_num(m["fluctuationsRatio"]) / 100, 4),
+                 "tv": _num(m.get("accumulatedTradingValueRaw"))} for m in st]
+        liquid = [r for r in rows if r["tv"] >= MIN_REP_VALUE] or rows
+        lead = sorted(liquid, key=lambda r: -r["chg1"] if side == "up" else r["chg1"])[:3]
+        return {"side": side, "no": x["no"], "name": x["name"], "chg1": round(_num(x["changeRate"]) / 100, 4),
+                "n": x.get("totalCount"), "up": x.get("riseCount"), "down": x.get("fallCount"),
+                "lead": [{k: r[k] for k in ("code", "name", "chg1")} for r in lead], "codes": [r["code"] for r in rows]}
+    with ThreadPoolExecutor(max_workers=4) as ex:
+        res = list(ex.map(one, pick))
+    return {"up": [r for r in res if r["side"] == "up"], "down": [r for r in res if r["side"] == "down"]}
 
 
 def collect(positions, kis_keys=None, log=print, prev=None):
@@ -404,7 +478,7 @@ def collect(positions, kis_keys=None, log=print, prev=None):
 
     # ---------- 테마별 오늘 등락판 (market_themes.json 의 네이버 업종·테마 묶음 전체 종목) ----------
     t0 = time.time()
-    out["themes"] = safe("테마 등락판", lambda: theme_board(safe, idx.get("KOSPI")))
+    out["themes"] = safe("테마 등락판", lambda: theme_board(safe, idx.get("KOSPI"), kis))
     log(f"  · 테마 등락판 {time.time() - t0:.0f}초")
 
     # ---------- 외국인·기관 순매수 상위 ----------

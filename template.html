@@ -313,6 +313,17 @@ tr.click{cursor:pointer}
 
 /* 테마 등락판 */
 .heat{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:8px}
+.hcell .fl{display:inline-block;font-size:10.5px;font-weight:700;line-height:16px;padding:0 6px;border-radius:8px;background:#fff;margin-left:2px;white-space:nowrap}
+.hcell .fl.u{color:#d03b3b}.hcell .fl.d{color:#2a78d6}.hcell .fl.n{color:#555}
+.hot{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin-top:18px;padding-top:14px;border-top:1px solid var(--border)}
+.hot h4{margin:0 0 6px;font-size:13.5px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.hot h4 small{font-weight:400;font-size:11.5px;opacity:.7}
+.hti{padding:8px 0;border-bottom:1px dashed var(--border)}
+.hti:last-child{border-bottom:0}
+.hti .h{display:flex;justify-content:space-between;gap:8px;font-weight:650;font-size:13px}
+.hti .h a{color:inherit;text-decoration:none}.hti .h a:hover{text-decoration:underline}
+.hti .s{font-size:11.5px;opacity:.85;margin-top:2px;line-height:1.55}
+@media (max-width:700px){.hot{grid-template-columns:1fr}.hot h4{flex-direction:column;align-items:flex-start;gap:1px}}
 .hcell{border-radius:11px;padding:11px 13px;background:var(--hc);color:var(--hk);min-height:96px}
 .hcell .ht{font-size:13px;font-weight:700;display:flex;justify-content:space-between;align-items:center;gap:6px}
 .hcell .hv{font-size:21px;font-weight:760;margin-top:1px;font-variant-numeric:tabular-nums;letter-spacing:-.01em}
@@ -725,6 +736,7 @@ footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.7;border-
         <div class="legend"><span><i class="key" style="background:var(--down)"></i>하락</span><span><i class="key" style="background:var(--up)"></i>상승</span><span><span class="mine" style="margin:0 4px 0 0;border:1px solid var(--border)">롱</span>내 보유</span></div>
       </div>
       <div class="heat" id="heat"></div>
+      <div class="hot" id="hot" hidden></div>
     </section>
     <section class="card mt">
       <div class="card-h">
@@ -1505,7 +1517,7 @@ function renderHeat(){
   if(!T?.rows?.length){ el.innerHTML='<div class="empty" style="grid-column:1/-1">테마 등락 데이터가 아직 없습니다. 다음 자동 업데이트 후 표시됩니다.</div>'; return; }
   const full=T.rows.some(t=>t.codes);
   document.getElementById('heatsub').textContent=full
-    ? `${dayLabel(T.date)} 기준 · 테마에 속한 시장 전체 종목(우선주·거래정지 제외)의 시가총액 가중 평균 · 대표 종목은 거래대금 10억 원 이상 중 가장 많이 오른 2개·내린 2개 · 네이버 증권 업종·테마 분류 (market_themes.json 에서 바꿀 수 있어요)`
+    ? `${dayLabel(T.date)} 기준 · 테마에 속한 시장 전체 종목(우선주·거래정지 제외)의 시가총액 가중 평균 · 대표 종목은 거래대금 10억 원 이상 중 가장 많이 오른 2개·내린 2개 · 비중은 코스피+코스닥 거래대금 중 그 테마 종목의 몫, 평소는 최근 ${Math.min(20,T.hist_days||0)||20}거래일 평균 (1.3배 이상 「돈 몰림」, 0.7배 이하 「관심 줄어듦」) · 네이버 증권 업종·테마 분류 (market_themes.json 에서 바꿀 수 있어요)`
     : `${dayLabel(T.date)} 기준 · 테마 대표 종목 등락률의 평균 · 다음 업데이트부터 시장 전체 종목 기준으로 바뀌어요`;
   el.innerHTML=T.rows.map(t=>{
     const a=Math.min(1,Math.abs(t.chg1)/.04), k=Math.round(8+a*72);
@@ -1520,7 +1532,32 @@ function renderHeat(){
       <div class="ht"><span>${esc(t.theme)}</span><span>${mine.map(x=>`<span class="mine">${x}</span>`).join('')}</span></div>
       <div class="hv">${pct(t.chg1,2)}</div>
       <div class="hreps">${line(ups)||'<div class="hr"><span style="opacity:.75"><i class="ar u">▲</i>상승 종목 없음</span></div>'}${line(downs)||'<div class="hr"><span style="opacity:.75"><i class="ar d">▼</i>하락 종목 없음</span></div>'}</div>
-      <div class="hs">상승 ${t.up} · 하락 ${t.down}${t.n?` <span style="opacity:.75">/ 전체 ${t.n}종목</span>`:''}</div></div>`; }).join('');
+      <div class="hs">상승 ${t.up} · 하락 ${t.down}${t.n?` <span style="opacity:.75">/ 전체 ${t.n}종목</span>`:''}</div>
+      ${t.share!=null?`<div class="hs">거래대금 ${tvTxt(t.tv)} · 비중 ${(t.share*100).toFixed(1)}% ${flowTag(t)}</div>`:''}</div>`; }).join('');
+  renderHot(T);
+}
+const tvTxt = v => v>=1e12?`${(v/1e12).toFixed(1)}조`:`${Math.round(v/1e8).toLocaleString('ko-KR')}억`;
+function flowTag(t){
+  if(t.ratio==null) return `<span class="fl n" title="평소와 비교하려면 5거래일 이상 기록이 필요해요">기록 쌓는 중</span>`;
+  const tip=`평소(최근 거래일 평균) 비중 ${(t.base*100).toFixed(1)}% → 오늘 ${(t.share*100).toFixed(1)}%`;
+  return t.ratio>=1.3?`<span class="fl u" title="${tip}">돈 몰림 ${t.ratio.toFixed(1)}배</span>`
+       : t.ratio<=0.7?`<span class="fl d" title="${tip}">관심 줄어듦 ${t.ratio.toFixed(1)}배</span>`
+       : `<span class="fl n" title="${tip}">평소 수준 ${t.ratio.toFixed(1)}배</span>`;
+}
+// 오늘 뜬 테마 — 고정 테마 밖에서 크게 움직인 네이버 테마
+function renderHot(T){
+  const H=T.hot, el=document.getElementById('hot');
+  if(!H){ el.hidden=true; return; }
+  el.hidden=false;
+  const item=x=>{
+    const held=(x.codes||[]).filter(c=>posBySym[c]);
+    const mine=held.map(c=>`<span class="tag plain">내 ${posBySym[c].side==='long'?'롱':'숏'} ${esc(posBySym[c].company_alias||c)}</span>`).join(' ');
+    return `<div class="hti"><div class="h"><a href="https://finance.naver.com/sise/sise_group_detail.naver?type=theme&no=${encodeURIComponent(x.no)}" target="_blank" rel="noopener noreferrer">${esc(x.name)}</a><span class="${dir(x.chg1)}">${pct(x.chg1,2)}</span></div>
+      <div class="s">상승 ${x.up} · 하락 ${x.down} <span style="opacity:.75">/ ${x.n}종목</span>${mine?` · ${mine}`:''}</div>
+      <div class="s">${x.side==='up'?'주도':'약세'}: ${x.lead.map(s=>`${esc(s.name)} <span class="${dir(s.chg1)}">${pct(s.chg1,1)}</span>`).join(' · ')}</div></div>`;
+  };
+  const col=(title,arr,none)=>`<div><h4>${title}<small>위 테마판에 없는 네이버 테마 · 네이버 평균 등락률</small></h4>${arr.length?arr.map(item).join(''):`<div class="hti s" style="opacity:.7">${none}</div>`}</div>`;
+  el.innerHTML=col('오늘 뜬 테마',H.up||[],'0.5% 넘게 오른 테마가 없어요')+col('오늘 약한 테마',H.down||[],'0.5% 넘게 내린 테마가 없어요');
 }
 
 // ============================================================
