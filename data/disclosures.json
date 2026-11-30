@@ -1,7 +1,103 @@
 {
- "captured_at": "2026-11-30T19:06:09.291724+09:00",
+ "captured_at": "2026-12-01T08:02:55.345387+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "side": "short",
+   "title": "[기재정정]생산중단",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-01",
+   "filer": "한화에어로스페이스",
+   "rcept_no": "20261201800011"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "박대우",
+   "rcept_no": "20261201000015"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "구동한",
+   "rcept_no": "20261201000014"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "최선영",
+   "rcept_no": "20261201000010"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "SONG JOOYOUNG",
+   "rcept_no": "20261201000007"
+  },
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "박찬갑",
+   "rcept_no": "20261201000005"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "형승용",
+   "rcept_no": "20261201000004"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "길민선",
+   "rcept_no": "20261201000003"
+  },
   {
    "code": "122640",
    "name": "예스티",
@@ -7383,18 +7479,6 @@
    "rcept_no": "20261016000505"
   },
   {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-16",
-   "filer": "이재용",
-   "rcept_no": "20261016000492"
-  },
-  {
    "code": "035420",
    "name": "NAVER",
    "side": "short",
@@ -7611,18 +7695,6 @@
    "rcept_no": "20261013800698"
   },
   {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "최대주주등소유주식변동신고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-13",
-   "filer": "삼성전자",
-   "rcept_no": "20261013800651"
-  },
-  {
    "code": "030200",
    "name": "KT",
    "side": "short",
@@ -7683,18 +7755,6 @@
    "rcept_no": "20261013800146"
   },
   {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등거래계획보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-13",
-   "filer": "이재용",
-   "rcept_no": "20261013000379"
-  },
-  {
    "code": "028300",
    "name": "HLB",
    "side": "short",
@@ -7729,18 +7789,6 @@
    "date": "2026-10-12",
    "filer": "삼성SDI",
    "rcept_no": "20261012800501"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "자기주식취득결과보고서",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-12",
-   "filer": "삼성전자",
-   "rcept_no": "20261012000421"
   },
   {
    "code": "042660",
@@ -7923,18 +7971,6 @@
    "rcept_no": "20261012000060"
   },
   {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-12",
-   "filer": "김은용",
-   "rcept_no": "20261012000021"
-  },
-  {
    "code": "440110",
    "name": "파두",
    "side": "long",
@@ -8101,18 +8137,6 @@
    "date": "2026-10-08",
    "filer": "홍성우",
    "rcept_no": "20261008000717"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-08",
-   "filer": "삼성물산",
-   "rcept_no": "20261008000706"
   },
   {
    "code": "003230",
@@ -8593,126 +8617,6 @@
    "date": "2026-10-02",
    "filer": "국민연금공단",
    "rcept_no": "20261002000146"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "category": "IR·실적 예고",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-01",
-   "filer": "현대로템",
-   "rcept_no": "20261001800654"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "결산실적공시예고(안내공시)",
-   "category": "IR·실적 예고",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-01",
-   "filer": "현대로템",
-   "rcept_no": "20261001800649"
-  },
-  {
-   "code": "267260",
-   "name": "HD현대일렉트릭",
-   "side": "short",
-   "title": "최대주주등소유주식변동신고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-01",
-   "filer": "HD현대일렉트릭",
-   "rcept_no": "20261001800430"
-  },
-  {
-   "code": "207940",
-   "name": "삼성바이오로직스",
-   "side": "long",
-   "title": "유상증자신주발행가액(안내공시)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-01",
-   "filer": "삼성바이오로직스",
-   "rcept_no": "20261001800318"
-  },
-  {
-   "code": "086790",
-   "name": "하나금융지주",
-   "side": "short",
-   "title": "[기재정정]주식소각결정",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": true,
-   "date": "2026-10-01",
-   "filer": "하나금융지주",
-   "rcept_no": "20261001800144"
-  },
-  {
-   "code": "003160",
-   "name": "디아이",
-   "side": "long",
-   "title": "단일판매ㆍ공급계약체결(자율공시)",
-   "category": "계약·수주",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-01",
-   "filer": "디아이",
-   "rcept_no": "20261001800054"
-  },
-  {
-   "code": "207940",
-   "name": "삼성바이오로직스",
-   "side": "long",
-   "title": "[기재정정]투자설명서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": true,
-   "date": "2026-10-01",
-   "filer": "삼성바이오로직스",
-   "rcept_no": "20261001000485"
-  },
-  {
-   "code": "207940",
-   "name": "삼성바이오로직스",
-   "side": "long",
-   "title": "[발행조건확정]증권신고서(지분증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-01",
-   "filer": "삼성바이오로직스",
-   "rcept_no": "20261001000477"
-  },
-  {
-   "code": "207940",
-   "name": "삼성바이오로직스",
-   "side": "long",
-   "title": "[기재정정]주요사항보고서(유상증자결정)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": true,
-   "date": "2026-10-01",
-   "filer": "삼성바이오로직스",
-   "rcept_no": "20261001000449"
-  },
-  {
-   "code": "086790",
-   "name": "하나금융지주",
-   "side": "short",
-   "title": "자기주식취득결과보고서",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-01",
-   "filer": "하나금융지주",
-   "rcept_no": "20261001000085"
   }
  ]
 }

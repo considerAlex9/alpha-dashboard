@@ -1,40 +1,7 @@
 {
- "captured_at": "2026-11-30T19:06:58.127488+09:00",
+ "captured_at": "2026-12-01T08:03:27.225158+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "USD|FOMC Member Waller Speaks|2026-11-20",
-   "time": "2026-11-20T22:25:00+09:00",
-   "country": "미국",
-   "title": "FOMC 위원 월러 발언",
-   "title_en": "FOMC Member Waller Speaks",
-   "impact": "보통",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
-  {
-   "key": "USD|Revised UoM Consumer Sentiment|2026-11-21",
-   "time": "2026-11-21T00:00:00+09:00",
-   "country": "미국",
-   "title": "미시간대 소비자심리 (확정)",
-   "title_en": "Revised UoM Consumer Sentiment",
-   "impact": "보통",
-   "forecast": "51.7",
-   "previous": "51.0",
-   "actual": ""
-  },
-  {
-   "key": "USD|Revised UoM Inflation Expectations|2026-11-21",
-   "time": "2026-11-21T00:00:00+09:00",
-   "country": "미국",
-   "title": "수정 UoM Inflation Expectations",
-   "title_en": "Revised UoM Inflation Expectations",
-   "impact": "보통",
-   "forecast": "",
-   "previous": "4.3%",
-   "actual": ""
-  },
   {
    "key": "JPY|Bank Holiday|2026-11-23",
    "time": "2026-11-23T09:00:00+09:00",
@@ -152,7 +119,7 @@
    "title": "ISM 제조업 지수",
    "title_en": "ISM Manufacturing PMI",
    "impact": "보통",
-   "forecast": "55.2",
+   "forecast": "55.0",
    "previous": "55.5",
    "actual": ""
   },
@@ -163,7 +130,7 @@
    "title": "JOLTS 구인 건수",
    "title_en": "JOLTS Job Openings",
    "impact": "보통",
-   "forecast": "7.49M",
+   "forecast": "7.44M",
    "previous": "7.52M",
    "actual": ""
   },
@@ -196,7 +163,7 @@
    "title": "비농업 고용",
    "title_en": "Non-Farm Employment Change",
    "impact": "높음",
-   "forecast": "92K",
+   "forecast": "94K",
    "previous": "165K",
    "actual": ""
   },
@@ -218,7 +185,7 @@
    "title": "미시간대 소비자심리 (예비)",
    "title_en": "Prelim UoM Consumer Sentiment",
    "impact": "보통",
-   "forecast": "53.1",
+   "forecast": "53.4",
    "previous": "51.0",
    "actual": ""
   },
