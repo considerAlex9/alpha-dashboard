@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-11-30T14:31:02.592249+09:00",
+ "captured_at": "2026-11-30T14:41:31.955527+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "side": "short",
+   "title": "단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "한전KPS",
+   "rcept_no": "20261130800560"
+  },
   {
    "code": "375500",
    "name": "DL이앤씨",
