@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-11-30T15:31:30.264692+09:00",
+ "captured_at": "2026-11-30T15:40:46.064938+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,54 @@
    "date": "2026-11-30",
    "filer": "DL이앤씨",
    "rcept_no": "20261130800288"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "최준헌",
+   "rcept_no": "20261130001419"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "김홍규",
+   "rcept_no": "20261130001409"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "김성은",
+   "rcept_no": "20261130001400"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "방은숙",
+   "rcept_no": "20261130001390"
   },
   {
    "code": "012450",
