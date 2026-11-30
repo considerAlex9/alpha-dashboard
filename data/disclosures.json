@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-11-30T13:25:42.015559+09:00",
+ "captured_at": "2026-11-30T13:43:45.192020+09:00",
  "days": 60,
  "items": [
   {
@@ -13,6 +13,30 @@
    "date": "2026-11-30",
    "filer": "DL이앤씨",
    "rcept_no": "20261130800288"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "장종각",
+   "rcept_no": "20261130000893"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "투자설명서(일괄신고)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-30",
+   "filer": "키움증권",
+   "rcept_no": "20261130000889"
   },
   {
    "code": "207940",
@@ -5653,18 +5677,6 @@
    "date": "2026-10-29",
    "filer": "키움증권",
    "rcept_no": "20261029000120"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "키움증권",
-   "rcept_no": "20261029000118"
   },
   {
    "code": "086790",
