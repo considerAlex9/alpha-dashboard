@@ -172,11 +172,15 @@ def main():
         print("  일별 기록: 휴장일이거나 장 시작 전이라 이번 값은 기록하지 않음")
 
     # 5) 다트 공시 — 키가 있을 때만, 실패해도 나머지는 그대로
-    if env.get("DART_API_KEY") and not quick:
+    #    빠른 모드(장중 10분)는 오늘 올라온 공시만 훑어 기존 목록에 더한다 → 텔레그램 공시 알림이 10분 안에 감
+    if env.get("DART_API_KEY"):
         try:
             import dart
             held = [(p["company_symbol"], p.get("company_alias") or p["company_name"], p["side"]) for p in portfolio["positions"]]
-            write_json(DATA / "disclosures.json", dart.collect(env["DART_API_KEY"], held))
+            if quick:
+                write_json(DATA / "disclosures.json", dart.merge(read_json(DATA / "disclosures.json", {}), dart.today(env["DART_API_KEY"], held)))
+            else:
+                write_json(DATA / "disclosures.json", dart.collect(env["DART_API_KEY"], held))
         except Exception as e:  # noqa: BLE001
             print(f"  [경고] 다트 공시 수집 실패: {e}")
 

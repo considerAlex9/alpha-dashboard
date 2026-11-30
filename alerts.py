@@ -115,8 +115,10 @@ def gather(now):
     for d in (_read(DATA / "disclosures.json", {}) or {}).get("items", []):
         if d.get("important") and d["date"] >= since:
             url = f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={d['rcept_no']}"
+            filer = f" · 제출 {e(d['filer'])}" if d.get("filer") and d["filer"] not in d["name"] and d["name"] not in d["filer"] else ""
             out.append((f"disc:{d['rcept_no']}", "공시",
-                        f"<b>{e(d['name'])}</b> ({side_ko.get(d['side'], '')}) <a href=\"{url}\">{e(d['title'])}</a> · {e(d['category'])}"))
+                        f"<b>{e(d['name'])}</b> ({side_ko.get(d['side'], '')}) · {e(d['category'])}{' · 정정' if d.get('correction') else ''}\n"
+                        f"   <a href=\"{url}\">{e(d['title'])}</a>{filer}"))
 
     # 한도
     nav = P["nav"]
@@ -195,6 +197,15 @@ def run(token, chat, log=print):
     for k, msg in reversed(new_news):
         send(token, chat, msg)
         sent[k] = now.isoformat()
+    # 보유 종목 공시는 따로 한 통 (원문 링크 포함)
+    disc = [x for x in new_ev if x[1] == "공시"]
+    new_ev = [x for x in new_ev if x[1] != "공시"]
+    if disc:
+        body = [f"📄 <b>보유 종목 새 공시 {len(disc)}건</b> · {now:%m/%d %H:%M}"] + [f"\n• {t}" for _, _, t in disc]
+        body.append(f'\n<a href="{SITE}#disclosure">대시보드 공시 탭</a>')
+        send(token, chat, "\n".join(body))
+        for k, *_ in disc:
+            sent[k] = now.isoformat()
     if new_ev:
         groups = {}
         for k, g, txt in new_ev:
@@ -210,7 +221,7 @@ def run(token, chat, log=print):
     cut = (now - timedelta(days=KEEP_DAYS)).isoformat()
     st["sent"] = {k: v for k, v in sent.items() if v >= cut}
     STATE.write_text(json.dumps(st, ensure_ascii=False, indent=1), encoding="utf-8")
-    log(f"  텔레그램 알림: 브리핑 {len(new_news)}건 · 알림 {len(new_ev)}건 보냄{' (첫 연결)' if first else ''}")
+    log(f"  텔레그램 알림: 브리핑 {len(new_news)}건 · 공시 {len(disc)}건 · 알림 {len(new_ev)}건 보냄{' (첫 연결)' if first else ''}")
 
 
 def _env():
