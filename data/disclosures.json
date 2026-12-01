@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-01T14:01:11.742956+09:00",
+ "captured_at": "2026-12-01T14:14:48.739334+09:00",
  "days": 60,
  "items": [
   {
@@ -13,6 +13,18 @@
    "date": "2026-12-01",
    "filer": "한화에어로스페이스",
    "rcept_no": "20261201800011"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "한재필",
+   "rcept_no": "20261201000190"
   },
   {
    "code": "005935",
@@ -6085,42 +6097,6 @@
    "date": "2026-10-29",
    "filer": "삼성전자",
    "rcept_no": "20261029000557"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "주요사항보고서(자기주식처분결정)",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "삼성전자",
-   "rcept_no": "20261029000539"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "특수관계인과의보험거래",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "삼성전자",
-   "rcept_no": "20261029000525"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "특수관계인에대한출자",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "삼성전자",
-   "rcept_no": "20261029000501"
   },
   {
    "code": "086790",
