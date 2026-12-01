@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-01T19:07:11.660213+09:00",
+ "captured_at": "2026-12-02T08:08:08.425396+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
   {
@@ -163,7 +163,7 @@
    "title": "비농업 고용",
    "title_en": "Non-Farm Employment Change",
    "impact": "높음",
-   "forecast": "94K",
+   "forecast": "92K",
    "previous": "165K",
    "actual": ""
   },
