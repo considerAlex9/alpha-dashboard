@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-01T10:01:09.604277+09:00",
+ "captured_at": "2026-12-01T10:13:07.046869+09:00",
  "days": 60,
  "items": [
   {
@@ -7371,18 +7371,6 @@
    "rcept_no": "20261019000344"
   },
   {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-19",
-   "filer": "최고은",
-   "rcept_no": "20261019000318"
-  },
-  {
    "code": "064350",
    "name": "현대로템",
    "side": "short",
@@ -7489,18 +7477,6 @@
    "date": "2026-10-16",
    "filer": "삼성바이오로직스",
    "rcept_no": "20261016800441"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-16",
-   "filer": "삼성물산",
-   "rcept_no": "20261016000505"
   },
   {
    "code": "035420",
