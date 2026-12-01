@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-01T15:50:27.352945+09:00",
+ "captured_at": "2026-12-01T16:02:28.214954+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "051600",
+   "name": "한전KPS",
+   "side": "short",
+   "title": "풍문또는보도에대한해명(미확정)",
+   "category": "조회공시·해명",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "한전KPS",
+   "rcept_no": "20261201800565"
+  },
   {
    "code": "035420",
    "name": "NAVER",
@@ -5883,18 +5895,6 @@
    "rcept_no": "20261030000123"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-30",
-   "filer": "키움증권",
-   "rcept_no": "20261030000119"
-  },
-  {
    "code": "030200",
    "name": "KT",
    "side": "short",
@@ -6157,18 +6157,6 @@
    "date": "2026-10-29",
    "filer": "삼성전자",
    "rcept_no": "20261029000564"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "특수관계인에대한증여",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "삼성전자",
-   "rcept_no": "20261029000557"
   },
   {
    "code": "086790",
