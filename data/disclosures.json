@@ -1,7 +1,55 @@
 {
- "captured_at": "2026-12-01T16:32:18.505289+09:00",
+ "captured_at": "2026-12-01T19:06:23.926742+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "440110",
+   "name": "파두",
+   "side": "long",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-01",
+   "filer": "파두",
+   "rcept_no": "20261201900692"
+  },
+  {
+   "code": "440110",
+   "name": "파두",
+   "side": "long",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-01",
+   "filer": "파두",
+   "rcept_no": "20261201900680"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "최대주주등소유주식변동신고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261201800877"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "[기재정정]중대재해발생(종속회사의주요경영사항)",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-01",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261201800864"
+  },
   {
    "code": "051600",
    "name": "한전KPS",
@@ -37,6 +85,18 @@
    "date": "2026-12-01",
    "filer": "한화에어로스페이스",
    "rcept_no": "20261201800011"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "최정현",
+   "rcept_no": "20261201000371"
   },
   {
    "code": "005935",
@@ -6145,18 +6205,6 @@
    "date": "2026-10-29",
    "filer": "삼성전자",
    "rcept_no": "20261029000573"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "특수관계인에대한증여",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "삼성전자",
-   "rcept_no": "20261029000567"
   },
   {
    "code": "086790",
