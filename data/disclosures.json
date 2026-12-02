@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-02T10:00:59.100772+09:00",
+ "captured_at": "2026-12-02T10:17:44.419806+09:00",
  "days": 60,
  "items": [
   {
@@ -1815,18 +1815,6 @@
    "rcept_no": "20261126000250"
   },
   {
-   "code": "047050",
-   "name": "포스코인터내셔널",
-   "side": "long",
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-26",
-   "filer": "포스코인터내셔널",
-   "rcept_no": "20261126000008"
-  },
-  {
    "code": "028300",
    "name": "HLB",
    "side": "short",
@@ -2763,18 +2751,6 @@
    "rcept_no": "20261119800497"
   },
   {
-   "code": "047050",
-   "name": "포스코인터내셔널",
-   "side": "long",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "category": "IR·실적 예고",
-   "important": true,
-   "correction": false,
-   "date": "2026-11-19",
-   "filer": "포스코인터내셔널",
-   "rcept_no": "20261119800406"
-  },
-  {
    "code": "042660",
    "name": "한화오션",
    "side": "short",
@@ -3097,18 +3073,6 @@
    "date": "2026-11-16",
    "filer": "KB금융",
    "rcept_no": "20261116002225"
-  },
-  {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "분기보고서 (2026.09)",
-   "category": "정기보고서",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-16",
-   "filer": "알지노믹스",
-   "rcept_no": "20261116002085"
   },
   {
    "code": "017670",
@@ -3483,18 +3447,6 @@
    "rcept_no": "20261113801115"
   },
   {
-   "code": "047050",
-   "name": "포스코인터내셔널",
-   "side": "long",
-   "title": "[기재정정]타인에대한채무보증결정",
-   "category": "주요 경영사항",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-13",
-   "filer": "포스코인터내셔널",
-   "rcept_no": "20261113800617"
-  },
-  {
    "code": "375500",
    "name": "DL이앤씨",
    "side": "short",
@@ -3589,18 +3541,6 @@
    "date": "2026-11-13",
    "filer": "삼성전자",
    "rcept_no": "20261113001281"
-  },
-  {
-   "code": "047050",
-   "name": "포스코인터내셔널",
-   "side": "long",
-   "title": "분기보고서 (2026.09)",
-   "category": "정기보고서",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-13",
-   "filer": "포스코인터내셔널",
-   "rcept_no": "20261113001240"
   },
   {
    "code": "035420",
@@ -4321,18 +4261,6 @@
    "date": "2026-11-10",
    "filer": "현대로템",
    "rcept_no": "20261110000372"
-  },
-  {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-10",
-   "filer": "한국산업은행",
-   "rcept_no": "20261110000368"
   },
   {
    "code": "064350",
@@ -5593,18 +5521,6 @@
    "date": "2026-11-02",
    "filer": "디아이",
    "rcept_no": "20261102800245"
-  },
-  {
-   "code": "047050",
-   "name": "포스코인터내셔널",
-   "side": "long",
-   "title": "연결재무제표기준영업(잠정)실적(공정공시)",
-   "category": "실적",
-   "important": true,
-   "correction": false,
-   "date": "2026-11-02",
-   "filer": "포스코인터내셔널",
-   "rcept_no": "20261102800220"
   },
   {
    "code": "207940",
@@ -6963,30 +6879,6 @@
    "rcept_no": "20261023800526"
   },
   {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-23",
-   "filer": "김상균",
-   "rcept_no": "20261023000483"
-  },
-  {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-23",
-   "filer": "홍성우",
-   "rcept_no": "20261023000482"
-  },
-  {
    "code": "207940",
    "name": "삼성바이오로직스",
    "side": "long",
@@ -7333,18 +7225,6 @@
    "date": "2026-10-20",
    "filer": "HD현대일렉트릭",
    "rcept_no": "20261020800720"
-  },
-  {
-   "code": "047050",
-   "name": "포스코인터내셔널",
-   "side": "long",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "category": "IR·실적 예고",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-20",
-   "filer": "포스코인터내셔널",
-   "rcept_no": "20261020800513"
   },
   {
    "code": "035420",
@@ -7729,18 +7609,6 @@
    "date": "2026-10-15",
    "filer": "LG씨엔에스",
    "rcept_no": "20261015800111"
-  },
-  {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-15",
-   "filer": "이성욱",
-   "rcept_no": "20261015000166"
   },
   {
    "code": "080220",
@@ -8197,42 +8065,6 @@
    "date": "2026-10-08",
    "filer": "가온전선",
    "rcept_no": "20261008800258"
-  },
-  {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-08",
-   "filer": "임종선",
-   "rcept_no": "20261008000731"
-  },
-  {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-08",
-   "filer": "한승렬",
-   "rcept_no": "20261008000727"
-  },
-  {
-   "code": "476830",
-   "name": "알지노믹스",
-   "side": "short",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-08",
-   "filer": "홍성우",
-   "rcept_no": "20261008000717"
   },
   {
    "code": "003230",
