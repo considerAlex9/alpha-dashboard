@@ -1,5 +1,35 @@
 [
  {
+  "id": 3520343,
+  "order_id": 46883,
+  "company_id": 16434,
+  "company_name": "알지노믹스",
+  "company_symbol": "476830",
+  "side": "cover",
+  "quantity": 65000,
+  "price": 30993.5948,
+  "commission": 2014583.6644,
+  "fx_rate": 1.0,
+  "value_krw": 2014583664.3711,
+  "realized_pnl": -197095205.8711,
+  "created_at": "2026-12-02T00:28:31+00:00"
+ },
+ {
+  "id": 3520342,
+  "order_id": 46882,
+  "company_id": 986,
+  "company_name": "Posco International Corporation",
+  "company_symbol": "047050",
+  "side": "sell",
+  "quantity": 40983,
+  "price": 49153.2638,
+  "commission": 2014448.2084,
+  "fx_rate": 1.0,
+  "value_krw": 2014448208.3814,
+  "realized_pnl": -60558663.0296,
+  "created_at": "2026-12-02T00:28:28+00:00"
+ },
+ {
   "id": 3273656,
   "order_id": 44737,
   "company_id": 2547,
