@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-02T08:07:18.192686+09:00",
+ "captured_at": "2026-12-02T09:01:20.290237+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "이인영",
+   "rcept_no": "20261202000003"
+  },
   {
    "code": "440110",
    "name": "파두",
