@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-02T10:41:13.933842+09:00",
+ "captured_at": "2026-12-02T10:49:33.188901+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "황이태",
+   "rcept_no": "20261202000050"
+  },
   {
    "code": "005935",
    "name": "삼성전자우",
@@ -5965,18 +5977,6 @@
    "date": "2026-10-29",
    "filer": "산일전기",
    "rcept_no": "20261029800777"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "기타경영사항(자율공시)",
-   "category": "주요 경영사항",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "삼성전자",
-   "rcept_no": "20261029800752"
   },
   {
    "code": "105560",
