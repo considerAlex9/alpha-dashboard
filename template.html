@@ -19,10 +19,11 @@
 <style>
 :root{
   color-scheme:light;
-  --page:#f3f4f6; --surface:#ffffff; --surface-2:#f5f6f8; --ink:#0b0b0b; --ink-2:#52514e; --muted:#75746f;
-  --grid:#eceef1; --axis:#c4c8cf; --border:rgba(15,23,42,.07); --shadow:0 1px 2px rgba(15,23,42,.04);
+  --page:#f2f4f6; --surface:#ffffff; --surface-2:#f4f5f7; --ink:#191f28; --ink-2:#4e5968; --muted:#8b95a1;
+  --grid:#eef0f3; --axis:#c9ced6; --border:rgba(2,32,71,.06); --shadow:0 1px 2px rgba(2,32,71,.03);
   /* 색 규칙: 빨강·파랑 = 가격 방향(상승·하락)만 · 상태 = 회색(정상) → 노랑(주의) → 주황(위험) · 화면 강조 = 먹색 */
-  --accent:#23262b; --accent-soft:rgba(35,38,43,.07); --on-accent:#fff; --bench:#898781;
+  --accent:#3182f6; --accent-soft:rgba(49,130,246,.10); --on-accent:#fff; --bench:#898781;
+  --brand-a:#0f2a5c; --brand-b:#2f6fe4;
   --long:#1baf7a; --short:#eb6834; --s1:#2a78d6; --s2:#eb6834; --s3:#1baf7a;
   --tgt:#0ca30c; --stp:#d03b3b;              /* 차트의 목표·손절 */
   --up:#d03b3b; --down:#2a78d6;              /* 한국식: 상승 빨강 · 하락 파랑 */
@@ -34,9 +35,9 @@
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
     color-scheme:dark;
-    --page:#0e0f11; --surface:#18191c; --surface-2:#1f2024; --ink:#f5f5f3; --ink-2:#c3c2b7; --muted:#a09f99;
+    --page:#0f1013; --surface:#1a1b20; --surface-2:#22242a; --ink:#f2f4f6; --ink-2:#c2c8d0; --muted:#8f98a3;
     --grid:#2a2b2f; --axis:#3a3b40; --border:rgba(255,255,255,.08); --shadow:none;
-    --accent:#e6e6e3; --accent-soft:rgba(230,230,227,.10); --on-accent:#111;
+    --accent:#4b93ff; --accent-soft:rgba(75,147,255,.16); --on-accent:#fff; --brand-a:#0c1f45; --brand-b:#2457b8;
     --long:#199e70; --short:#d95926; --s1:#3987e5; --s2:#d95926; --s3:#199e70; --tgt:#2fb344; --stp:#e66767;
     --up:#e66767; --down:#3987e5; --dot:#45464b;
     --good:#9aa3b0; --warn:#f0b429; --serious:#f59342; --crit:#fb7a3c;
@@ -46,9 +47,9 @@
 }
 :root[data-theme="dark"]{
   color-scheme:dark;
-  --page:#0e0f11; --surface:#18191c; --surface-2:#1f2024; --ink:#f5f5f3; --ink-2:#c3c2b7; --muted:#a09f99;
+  --page:#0f1013; --surface:#1a1b20; --surface-2:#22242a; --ink:#f2f4f6; --ink-2:#c2c8d0; --muted:#8f98a3;
   --grid:#2a2b2f; --axis:#3a3b40; --border:rgba(255,255,255,.08); --shadow:none;
-  --accent:#e6e6e3; --accent-soft:rgba(230,230,227,.10); --on-accent:#111;
+  --accent:#4b93ff; --accent-soft:rgba(75,147,255,.16); --on-accent:#fff; --brand-a:#0c1f45; --brand-b:#2457b8;
   --long:#199e70; --short:#d95926; --s1:#3987e5; --s2:#d95926; --s3:#199e70; --tgt:#2fb344; --stp:#e66767;
   --up:#e66767; --down:#3987e5; --dot:#45464b;
   --good:#9aa3b0; --warn:#f0b429; --serious:#f59342; --crit:#fb7a3c;
@@ -69,12 +70,12 @@ svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-widt
   border-bottom:1px solid var(--border)}
 .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 8px}
 .brand{display:flex;align-items:center;gap:12px;min-width:0}
-.mark{width:34px;height:34px;border-radius:9px;background:var(--accent);color:var(--on-accent);display:grid;place-items:center;font-weight:800;font-size:14px;letter-spacing:-.02em;flex:none}
+.mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--brand-b),var(--brand-a));color:#fff;box-shadow:0 4px 12px rgba(47,111,228,.25);display:grid;place-items:center;font-weight:800;font-size:14px;letter-spacing:-.02em;flex:none}
 .brand .eyebrow{font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:650}
 .brand h1{margin:0;font-size:18px;font-weight:700;letter-spacing:-.02em;white-space:nowrap}
 .status{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 @media (max-width:640px){ .bar{flex-wrap:wrap;row-gap:8px} .status{justify-content:flex-start;width:100%} }
-.pill{display:inline-flex;align-items:center;gap:6px;padding:5px 12px;border-radius:8px;background:var(--surface-2);border:1px solid transparent;
+.pill{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border-radius:999px;background:var(--surface-2);border:1px solid transparent;
   font-size:12px;color:var(--ink-2);white-space:nowrap}
 .pill b{color:var(--ink);font-weight:700}
 .live{width:7px;height:7px;border-radius:50%;background:var(--good);box-shadow:0 0 0 3px color-mix(in srgb,var(--good) 25%,transparent)}
@@ -82,11 +83,13 @@ svg.i{width:16px;height:16px;flex:none;stroke:currentColor;fill:none;stroke-widt
 .iconbtn:hover{color:var(--ink)}
 nav.tabs{display:flex;gap:2px;overflow-x:auto;scrollbar-width:none;margin:0 -4px}
 nav.tabs::-webkit-scrollbar{display:none}
-nav.tabs button{flex:none;display:flex;align-items:center;gap:7px;border:0;background:none;color:var(--muted);padding:11px 13px 12px;
-  cursor:pointer;border-bottom:2px solid transparent;font-size:14px;font-weight:500;white-space:nowrap;transition:color .15s}
+nav.tabs{padding:6px 0 10px}
+nav.tabs button{flex:none;display:flex;align-items:center;gap:7px;border:0;background:none;color:var(--ink-2);padding:8px 14px;border-radius:999px;
+  cursor:pointer;font-size:14px;font-weight:600;white-space:nowrap;transition:background .15s,color .15s}
+nav.tabs button:hover{background:var(--surface-2)}
 nav.tabs button svg{opacity:.75}
 nav.tabs button:hover{color:var(--ink)}
-nav.tabs button[aria-selected="true"]{color:var(--ink);font-weight:700;border-bottom-color:var(--ink)}
+nav.tabs button[aria-selected="true"]{color:var(--accent);font-weight:700;background:var(--accent-soft)}
 nav.tabs button[aria-selected="true"] svg{opacity:1}
 nav.tabs button[aria-selected="true"] svg{color:var(--accent)}
 nav.tabs .badge{min-width:18px;height:18px;padding:0 5px;border-radius:9px;background:var(--crit);color:#fff;font-size:12px;font-weight:700;display:grid;place-items:center}
@@ -98,7 +101,7 @@ main{padding:30px 0 80px}
 .ph{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:20px}
 .ph h2{margin:0;font-size:28px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
 .ph p{margin:6px 0 0;color:var(--muted);font-size:14px}
-.card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 24px;box-shadow:var(--shadow)}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:20px;padding:24px 26px;box-shadow:var(--shadow)}
 .card-h{display:flex;justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:wrap;margin-bottom:18px}
 .card-h h3{margin:0;font-size:16px;font-weight:700;letter-spacing:-.02em;display:flex;align-items:center;gap:7px}
 .card-h h3 svg{color:var(--muted)}
@@ -119,8 +122,27 @@ main{padding:30px 0 80px}
 
 /* 핵심 지표 */
 .hero{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:18px}
+.welcome{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;align-items:stretch;border-radius:24px;padding:30px 32px;color:#fff;
+  background:radial-gradient(120% 140% at 100% 0%,rgba(255,255,255,.14),transparent 55%),linear-gradient(135deg,var(--brand-a) 0%,var(--brand-b) 100%);
+  box-shadow:0 10px 30px rgba(15,42,92,.18)}
+.welcome .wk{font-size:12px;opacity:.75;letter-spacing:.02em}
+.welcome h2{margin:4px 0 18px;font-size:28px;font-weight:800;letter-spacing:-.03em}
+.wnums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.wnums .l{font-size:12px;opacity:.72}
+.wnums .v{font-size:24px;font-weight:800;letter-spacing:-.03em;margin-top:4px;white-space:nowrap}
+.wnums .n{font-size:12px;opacity:.8;margin-top:2px;white-space:nowrap}
+.wnums .wu{color:#ffb4b4} .wnums .wd{color:#b9d4ff}
+.quote{margin:0;border-radius:18px;padding:20px 22px;background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.16);display:flex;flex-direction:column;gap:10px;backdrop-filter:blur(4px)}
+.quote .qh{display:flex;justify-content:space-between;align-items:center;font-size:12px;opacity:.8}
+.quote .qh button{border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:999px;padding:3px 10px;font-size:12px;cursor:pointer}
+.quote .qh button:hover{background:rgba(255,255,255,.24)}
+.quote blockquote{margin:0;font-size:18px;font-weight:700;line-height:1.5;letter-spacing:-.02em;word-break:keep-all}
+.quote .qe{font-size:12px;opacity:.7;font-style:italic;line-height:1.5}
+.quote figcaption{margin-top:auto;font-size:14px;font-weight:700}
+.quote figcaption span{font-weight:400;opacity:.75;margin-left:6px;font-size:12px}
+@media (max-width:980px){ .welcome{grid-template-columns:1fr;padding:24px 22px} .wnums{grid-template-columns:repeat(2,minmax(0,1fr))} }
 .hero>*{min-width:0}
-.nav-big{font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1.05;margin:10px 0 8px}
+.nav-big{font-size:40px;font-weight:800;letter-spacing:-.04em;line-height:1.05;margin:12px 0 10px}
 .nav-big small{font-size:18px;font-weight:600;color:var(--ink-2);margin-left:4px;letter-spacing:0}
 .ret{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;padding:3px 10px;border-radius:999px}
 .ret.up{background:color-mix(in srgb,var(--up) 12%,transparent)} .ret.down{background:color-mix(in srgb,var(--down) 12%,transparent)}
@@ -564,7 +586,8 @@ tr.click{cursor:pointer}
 #tip .t{color:var(--muted);margin-bottom:4px}
 #tip .row{display:flex;justify-content:space-between;gap:16px;align-items:center;line-height:1.7}
 #tip .row span:last-child{font-weight:650;font-variant-numeric:tabular-nums}
-footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.7;border-top:1px solid var(--grid);padding-top:16px}
+footer{margin-top:48px;color:var(--muted);font-size:12px;line-height:1.7;border-top:1px solid var(--grid);padding:24px 0 8px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+footer b{color:var(--ink-2);font-weight:700;letter-spacing:.02em}
 
 @media (max-width:1100px){ .c5{grid-template-columns:repeat(3,1fr)} .hero{grid-template-columns:1fr 1fr} .hero>:first-child{grid-column:1/-1} }
 @media (max-width:860px){
@@ -640,8 +663,15 @@ footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.7;border-
 <main class="wrap">
   <!-- ================= 포트폴리오 ================= -->
   <div class="panel" id="p-portfolio">
-    <div class="ph"><div><h2>포트폴리오</h2><p>성과, 리스크, 보유 종목을 한눈에</p></div></div>
-    <section class="hero">
+    <section class="welcome">
+      <div class="wl">
+        <div class="wk" id="wday"></div>
+        <h2>오늘의 보드</h2>
+        <div class="wnums" id="wnums"></div>
+      </div>
+      <figure class="quote" id="quote"></figure>
+    </section>
+    <section class="hero mt">
       <div class="card">
         <div class="sub">순자산 NAV</div>
         <div class="nav-big" id="nav"></div>
@@ -968,7 +998,7 @@ footer{margin-top:28px;color:var(--muted);font-size:12px;line-height:1.7;border-
     </div>
   </div>
 
-  <footer>© 2026 Alex Ku. 이 사이트의 모든 권리는 Alex Ku에게 있습니다.</footer>
+  <footer><span><b>ALPHA LENZ</b> · 롱숏 포트폴리오 보드</span><span>© 2026 Alex Ku. 이 사이트의 모든 권리는 Alex Ku에게 있습니다.</span></footer>
 </main>
 <div class="tamodal" id="tamodal" hidden><div class="bg" data-close></div><div class="box" role="dialog" aria-modal="true" aria-label="종목 차트"><div id="tadetail"></div></div></div>
 <div id="tip"></div>
@@ -1209,7 +1239,61 @@ const alertHtml = a => `<div class="alert ${a.lvl}"><span class="ic">${ico(a.lvl
 // ============================================================
 // 탭 1. 포트폴리오
 // ============================================================
+
+// 오늘의 명언 — 투자 대가들의 널리 알려진 말 (영어 원문 + 우리말 옮김). 하루에 하나씩, ↻ 로 넘겨 보기
+const QUOTES=[
+  ['첫째 원칙, 돈을 잃지 마라. 둘째 원칙, 첫째 원칙을 잊지 마라.','Rule No. 1: Never lose money. Rule No. 2: Never forget rule No. 1.','워런 버핏','버크셔 해서웨이'],
+  ['남들이 욕심낼 때 두려워하고, 남들이 두려워할 때 욕심내라.','Be fearful when others are greedy and greedy when others are fearful.','워런 버핏','버크셔 해서웨이'],
+  ['가격은 당신이 내는 것이고, 가치는 당신이 얻는 것이다.','Price is what you pay. Value is what you get.','워런 버핏','버크셔 해서웨이'],
+  ['썰물이 빠져야 누가 벌거벗고 수영했는지 알 수 있다.',"Only when the tide goes out do you discover who's been swimming naked.",'워런 버핏','버크셔 해서웨이'],
+  ['그저 그런 기업을 싼값에 사는 것보다 훌륭한 기업을 적정한 값에 사는 편이 훨씬 낫다.',"It's far better to buy a wonderful company at a fair price than a fair company at a wonderful price.",'워런 버핏','버크셔 해서웨이'],
+  ['주식시장은 참을성 없는 사람의 돈을 참을성 있는 사람에게 옮겨 주는 장치다.','The stock market is a device for transferring money from the impatient to the patient.','워런 버핏','버크셔 해서웨이'],
+  ['우리가 가장 좋아하는 보유 기간은 "영원히"다.','Our favorite holding period is forever.','워런 버핏','버크셔 해서웨이'],
+  ['큰돈은 사고파는 데서가 아니라 기다리는 데서 나온다.','The big money is not in the buying and selling, but in the waiting.','찰리 멍거','버크셔 해서웨이 부회장'],
+  ['뒤집어라, 언제나 뒤집어 생각하라.','Invert, always invert.','찰리 멍거','버크셔 해서웨이 부회장'],
+  ['내가 알고 싶은 건 내가 어디서 죽을지뿐이다. 그러면 거기엔 절대 가지 않을 테니까.',"All I want to know is where I'm going to die, so I'll never go there.",'찰리 멍거','버크셔 해서웨이 부회장'],
+  ['시장은 단기적으로는 투표 기계지만, 장기적으로는 저울이다.','In the short run, the market is a voting machine but in the long run, it is a weighing machine.','벤저민 그레이엄','가치투자의 아버지'],
+  ['투자자의 가장 큰 문제, 심지어 최악의 적은 바로 자기 자신일 가능성이 크다.',"The investor's chief problem—and even his worst enemy—is likely to be himself.",'벤저민 그레이엄','가치투자의 아버지'],
+  ['무엇을 갖고 있는지, 그리고 왜 갖고 있는지 알아라.','Know what you own, and know why you own it.','피터 린치','피델리티 마젤란 펀드'],
+  ['조정 그 자체보다, 조정에 대비하거나 조정을 예측하려다 잃은 돈이 훨씬 많다.','Far more money has been lost by investors preparing for corrections, or trying to anticipate corrections, than has been lost in corrections themselves.','피터 린치','피델리티 마젤란 펀드'],
+  ['이 바닥에서 실력이 좋다는 건 열 번 중 여섯 번 맞힌다는 뜻이다.',"In this business, if you're good, you're right six times out of ten.",'피터 린치','피델리티 마젤란 펀드'],
+  ['강세장은 비관 속에서 태어나 회의 속에서 자라고, 낙관 속에서 무르익어 환희 속에서 죽는다.','Bull markets are born on pessimism, grow on skepticism, mature on optimism, and die on euphoria.','존 템플턴','템플턴 그로스 펀드'],
+  ['투자에서 가장 위험한 말은 "이번엔 다르다"이다.',"The four most dangerous words in investing are: 'this time it's different.'",'존 템플턴','템플턴 그로스 펀드'],
+  ['내게 큰돈을 벌어 준 것은 생각이 아니었다. 언제나 버티고 앉아 있는 것이었다.','It never was my thinking that made the big money for me. It always was my sitting.','제시 리버모어','전설적 트레이더'],
+  ['월가에 새로운 것은 없다. 투기는 저 언덕만큼이나 오래됐으니까.',"There is nothing new in Wall Street. There can't be because speculation is as old as the hills.",'제시 리버모어','전설적 트레이더'],
+  ['중요한 건 맞았느냐 틀렸느냐가 아니라, 맞았을 때 얼마나 벌고 틀렸을 때 얼마나 잃느냐다.',"It's not whether you're right or wrong that's important, but how much money you make when you're right and how much you lose when you're wrong.",'조지 소로스','퀀텀 펀드'],
+  ['주식시장은 모든 것의 가격은 알지만 그 무엇의 가치도 모르는 사람들로 가득하다.','The stock market is filled with individuals who know the price of everything, but the value of nothing.','필립 피셔','성장주 투자의 아버지'],
+  ['예측할 수는 없다. 대비할 수 있을 뿐이다.',"You can't predict. You can prepare.",'하워드 막스','오크트리 캐피털'],
+  ['돈 버는 데 집중하지 말고, 가진 것을 지키는 데 집중하라.',"Don't focus on making money; focus on protecting what you have.",'폴 튜더 존스','튜더 인베스트먼트'],
+  ['건초 더미에서 바늘을 찾지 말고, 건초 더미를 통째로 사라.',"Don't look for the needle in the haystack. Just buy the haystack!",'존 보글','뱅가드 창업자'],
+  ['가치투자의 핵심은 역발상 기질과 계산기의 결합이다.','Value investing is at its core the marriage of a contrarian streak and a calculator.','세스 클라만','바우포스트 그룹'],
+  ['수정 구슬에 기대 사는 사람은 깨진 유리를 씹게 된다.','He who lives by the crystal ball will eat shattered glass.','레이 달리오','브리지워터 어소시에이츠'],
+];
+let quoteIdx=null;
+function renderQuote(){
+  if(quoteIdx==null){ const k=new Date(Date.now()+9*3600e3); quoteIdx=Math.floor(k.getTime()/864e5)%QUOTES.length; }
+  const [ko,en,by,role]=QUOTES[quoteIdx];
+  document.getElementById('quote').innerHTML=`<div class="qh"><span>오늘의 명언</span><button type="button" id="qnext" title="다른 명언 보기">↻ 다음</button></div>
+    <blockquote>“${esc(ko)}”</blockquote><div class="qe">${esc(en)}</div><figcaption>${esc(by)}<span>${esc(role)}</span></figcaption>`;
+  document.getElementById('qnext').onclick=()=>{ quoteIdx=(quoteIdx+1)%QUOTES.length; renderQuote(); };
+}
+function renderWelcome(){
+  const W=['일','월','화','수','목','금','토'], k=new Date(Date.now()+9*3600e3);
+  const tm=(document.getElementById('asof')?.textContent||'').match(/(\d{1,2}:\d{2})\s*업데이트/);
+  document.getElementById('wday').textContent=`${k.getUTCMonth()+1}월 ${k.getUTCDate()}일 ${W[k.getUTCDay()]}요일${tm?` · ${tm[1]} 업데이트`:''}`;
+  const A=D.attr, K=(M?.domestic||[]).find(x=>x.symbol==='KOSPI');
+  const cls=v=>v>0?'wu':v<0?'wd':'';
+  const box=(l,v,n)=>`<div><div class="l">${l}</div><div class="v">${v}</div><div class="n">${n}</div></div>`;
+  document.getElementById('wnums').innerHTML=[
+    A?box('오늘 손익',`<span class="${cls(A.pnl)}">${won(A.pnl,true)}</span>`,`${pct(A.pnl/(A.nav-A.pnl))} · ${dayLabel(A.date)}`):box('오늘 손익','—',''),
+    box('누적 수익률',`<span class="${cls(P.total_pnl_pct)}">${pct(P.total_pnl_pct)}</span>`,`순자산 ${(P.nav/1e8).toLocaleString('ko-KR',{maximumFractionDigits:1})}억 원`),
+    box('리더보드',me?`${me.rank}위`:'—',me?`참가자 ${D.me.participants}명 중`:'순위 확인 불가'),
+    K?box('코스피',`${K.bars.at(-1)[4].toLocaleString('ko-KR',{maximumFractionDigits:2})}`,`<span class="${cls(K.chg1)}">${pct(K.chg1)}</span> 전일 대비`):box('코스피','—',''),
+  ].join('');
+  renderQuote();
+}
 function renderPortfolio(){
+  try{ renderWelcome(); }catch(e){ console.warn('오늘의 보드',e); }
   document.getElementById('nav').innerHTML=`${(P.nav/1e8).toLocaleString('ko-KR',{minimumFractionDigits:2,maximumFractionDigits:2})}<small>억 원</small>`;
   document.getElementById('navsub').innerHTML=
     `<span class="ret ${dir(P.total_pnl)}">${pct(P.total_pnl_pct)}</span> <span class="sub" style="margin-left:6px">총손익 <b class="${dir(P.total_pnl)}">${won(P.total_pnl,true)}원</b> · 초기자본 ${won(P.initial_capital)}원</span>`;
