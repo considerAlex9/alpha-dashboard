@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-02T11:09:22.578134+09:00",
+ "captured_at": "2026-12-02T11:17:23.132568+09:00",
  "days": 60,
  "items": [
   {
@@ -147,6 +147,18 @@
    "rcept_no": "20261201000371"
   },
   {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "노양욱",
+   "rcept_no": "20261201000343"
+  },
+  {
    "code": "005935",
    "name": "삼성전자우",
    "side": "long",
@@ -265,6 +277,18 @@
    "date": "2026-12-01",
    "filer": "한희구",
    "rcept_no": "20261201000148"
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-01",
+   "filer": "FILLIMITED",
+   "rcept_no": "20261201000138"
   },
   {
    "code": "005935",
@@ -1755,6 +1779,18 @@
    "rcept_no": "20261126000703"
   },
   {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-26",
+   "filer": "이민상",
+   "rcept_no": "20261126000633"
+  },
+  {
    "code": "086790",
    "name": "하나금융지주",
    "side": "short",
@@ -2655,6 +2691,18 @@
    "rcept_no": "20261120000155"
   },
   {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-20",
+   "filer": "MiriCapitalManagementLLC",
+   "rcept_no": "20261120000153"
+  },
+  {
    "code": "039490",
    "name": "키움증권",
    "side": "short",
@@ -2907,6 +2955,18 @@
    "rcept_no": "20261118000260"
   },
   {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-18",
+   "filer": "이동범",
+   "rcept_no": "20261118000256"
+  },
+  {
    "code": "207940",
    "name": "삼성바이오로직스",
    "side": "long",
@@ -2929,6 +2989,30 @@
    "date": "2026-11-18",
    "filer": "전인장",
    "rcept_no": "20261118000246"
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-18",
+   "filer": "정유주",
+   "rcept_no": "20261118000243"
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-18",
+   "filer": "이대효",
+   "rcept_no": "20261118000237"
   },
   {
    "code": "005935",
@@ -3301,6 +3385,18 @@
    "date": "2026-11-16",
    "filer": "키움증권",
    "rcept_no": "20261116000877"
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-16",
+   "filer": "FILLIMITED",
+   "rcept_no": "20261116000842"
   },
   {
    "code": "108490",
@@ -3687,6 +3783,18 @@
    "rcept_no": "20261113000375"
   },
   {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-13",
+   "filer": "TheMiriStrategicEmergingMarketsFundLP",
+   "rcept_no": "20261113000320"
+  },
+  {
    "code": "080220",
    "name": "제주반도체",
    "side": "long",
@@ -3987,6 +4095,18 @@
    "rcept_no": "20261112000011"
   },
   {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "분기보고서 (2026.09)",
+   "category": "정기보고서",
+   "important": false,
+   "correction": false,
+   "date": "2026-11-12",
+   "filer": "지니언스",
+   "rcept_no": "20261112000006"
+  },
+  {
    "code": "440110",
    "name": "파두",
    "side": "long",
@@ -4009,6 +4129,18 @@
    "date": "2026-11-11",
    "filer": "파두",
    "rcept_no": "20261111900277"
+  },
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "기업설명회(IR)개최",
+   "category": "IR·실적 예고",
+   "important": true,
+   "correction": false,
+   "date": "2026-11-11",
+   "filer": "지니언스",
+   "rcept_no": "20261111900231"
   },
   {
    "code": "039490",
