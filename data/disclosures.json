@@ -1,7 +1,43 @@
 {
- "captured_at": "2026-12-02T13:41:05.097035+09:00",
+ "captured_at": "2026-12-02T13:51:25.519399+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "단일판매ㆍ공급계약체결(자회사의 주요경영사항)",
+   "category": "계약·수주",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261202800215"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "[기재정정]투자판단관련주요경영사항(자회사의 주요경영사항)",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-02",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261202800206"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "투자설명서(일괄신고)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "키움증권",
+   "rcept_no": "20261202000156"
+  },
   {
    "code": "039490",
    "name": "키움증권",
