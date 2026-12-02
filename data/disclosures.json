@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-02T15:40:26.054728+09:00",
+ "captured_at": "2026-12-02T15:50:24.794461+09:00",
  "days": 60,
  "items": [
   {
@@ -37,6 +37,42 @@
    "date": "2026-12-02",
    "filer": "OCI홀딩스",
    "rcept_no": "20261202800206"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "이병현",
+   "rcept_no": "20261202000255"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "키움증권",
+   "rcept_no": "20261202000254"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "박우성",
+   "rcept_no": "20261202000253"
   },
   {
    "code": "039490",
