@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-02T15:50:24.794461+09:00",
+ "captured_at": "2026-12-02T16:02:15.527615+09:00",
  "days": 60,
  "items": [
   {
@@ -37,6 +37,18 @@
    "date": "2026-12-02",
    "filer": "OCI홀딩스",
    "rcept_no": "20261202800206"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "키움증권",
+   "rcept_no": "20261202000261"
   },
   {
    "code": "005935",
@@ -5907,30 +5919,6 @@
    "rcept_no": "20261102000262"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-02",
-   "filer": "키움증권",
-   "rcept_no": "20261102000141"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-02",
-   "filer": "키움증권",
-   "rcept_no": "20261102000043"
-  },
-  {
    "code": "042660",
    "name": "한화오션",
    "side": "short",
@@ -6027,18 +6015,6 @@
    "rcept_no": "20261030000719"
   },
   {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "주식등의대량보유상황보고서(일반)",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-30",
-   "filer": "삼성물산",
-   "rcept_no": "20261030000716"
-  },
-  {
    "code": "207940",
    "name": "삼성바이오로직스",
    "side": "long",
@@ -6109,18 +6085,6 @@
    "date": "2026-10-30",
    "filer": "제주반도체",
    "rcept_no": "20261030000638"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-30",
-   "filer": "키움증권",
-   "rcept_no": "20261030000613"
   },
   {
    "code": "108490",
