@@ -638,7 +638,6 @@ footer b{color:var(--ink-2);font-weight:700;letter-spacing:.02em}
       </div>
       <div class="status">
         <span class="pill hide-m"><span class="live"></span><span id="asof"></span></span>
-        <span class="pill" id="rankchip"></span>
         <a class="pill" href="us.html" style="text-decoration:none" title="미국 주식 패턴 터미널">미국 패턴 터미널 ↗</a>
         <button class="pill installbtn" id="installbtn" title="휴대폰·컴퓨터에 앱처럼 설치"><svg class="i" style="width:14px;height:14px"><use href="#i-phone"/></svg>앱으로 설치</button>
         <button class="iconbtn" id="theme" title="밝은 화면 / 어두운 화면 전환" aria-label="화면 테마 전환"><svg class="i"><use href="#i-moon"/></svg></button>
@@ -1175,7 +1174,7 @@ const tile = (l,v,n,cls='') => `<div class="card tile ${cls}"><div class="l">${l
 // ============================================================
 let me = D.me && D.me.rank ? D.me : null;          // 내 순위 요약은 공개, 전체 리더보드는 잠김
 document.getElementById('asof').textContent=`${KST(D.captured_at)} 업데이트 · 가격 ${KST(P.price_as_of)}`;
-document.getElementById('rankchip').innerHTML = me ? `리더보드 <b>${me.rank}위</b> / ${D.me.participants}` : '순위 확인 불가';
+// 리더보드 순위는 상단에 두지 않음 — 대회 동향 탭에서 확인
 
 const posBySym = Object.fromEntries(P.positions.map(p=>[p.company_symbol,p]));
 const LIM = D.limits || {};
@@ -1281,14 +1280,13 @@ function renderWelcome(){
   const W=['일','월','화','수','목','금','토'], k=new Date(Date.now()+9*3600e3);
   const tm=(document.getElementById('asof')?.textContent||'').match(/(\d{1,2}:\d{2})\s*업데이트/);
   document.getElementById('wday').textContent=`${k.getUTCMonth()+1}월 ${k.getUTCDate()}일 ${W[k.getUTCDay()]}요일${tm?` · ${tm[1]} 업데이트`:''}`;
-  const A=D.attr, K=(M?.domestic||[]).find(x=>x.symbol==='KOSPI');
+  const A=D.attr, K=(M?.domestic||[]).find(x=>x.symbol==='KOSPI'), Q=(M?.domestic||[]).find(x=>x.symbol==='KOSDAQ');
   const cls=v=>v>0?'wu':v<0?'wd':'';
   const box=(l,v,n)=>`<div><div class="l">${l}</div><div class="v">${v}</div><div class="n">${n}</div></div>`;
   document.getElementById('wnums').innerHTML=[
     A?box('오늘 손익',`<span class="${cls(A.pnl)}">${won(A.pnl,true)}</span>`,`${pct(A.pnl/(A.nav-A.pnl))} · ${dayLabel(A.date)}`):box('오늘 손익','—',''),
     box('누적 수익률',`<span class="${cls(P.total_pnl_pct)}">${pct(P.total_pnl_pct)}</span>`,`순자산 ${(P.nav/1e8).toLocaleString('ko-KR',{maximumFractionDigits:1})}억 원`),
-    box('리더보드',me?`${me.rank}위`:'—',me?`참가자 ${D.me.participants}명 중`:'순위 확인 불가'),
-    K?box('코스피',`${K.bars.at(-1)[4].toLocaleString('ko-KR',{maximumFractionDigits:2})}`,`<span class="${cls(K.chg1)}">${pct(K.chg1)}</span> 전일 대비`):box('코스피','—',''),
+    ...[['코스피',K],['코스닥',Q]].map(([n,x])=>x?box(n,`${x.bars.at(-1)[4].toLocaleString('ko-KR',{maximumFractionDigits:2})}`,`<span class="${cls(x.chg1)}">${pct(x.chg1)}</span> 전일 대비`):box(n,'—','')),
   ].join('');
   renderQuote();
 }
