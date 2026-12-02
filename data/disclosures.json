@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-02T11:24:56.921531+09:00",
+ "captured_at": "2026-12-02T11:32:31.298119+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-02",
+   "filer": "키움증권",
+   "rcept_no": "20261202000088"
+  },
   {
    "code": "039490",
    "name": "키움증권",
@@ -5833,18 +5845,6 @@
    "date": "2026-10-30",
    "filer": "DL이앤씨",
    "rcept_no": "20261030800725"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "기업설명회(IR)개최(안내공시)",
-   "category": "IR·실적 예고",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-30",
-   "filer": "키움증권",
-   "rcept_no": "20261030800503"
   },
   {
    "code": "042660",
