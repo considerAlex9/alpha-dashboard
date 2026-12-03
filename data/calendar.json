@@ -1,29 +1,7 @@
 {
- "captured_at": "2026-12-03T19:02:50.024310+09:00",
+ "captured_at": "2026-12-04T08:03:21.963778+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "USD|Flash Manufacturing PMI|2026-11-23",
-   "time": "2026-11-23T23:45:00+09:00",
-   "country": "미국",
-   "title": "제조업 PMI 속보치",
-   "title_en": "Flash Manufacturing PMI",
-   "impact": "보통",
-   "forecast": "54.5",
-   "previous": "56.0",
-   "actual": ""
-  },
-  {
-   "key": "USD|Flash Services PMI|2026-11-23",
-   "time": "2026-11-23T23:45:00+09:00",
-   "country": "미국",
-   "title": "서비스업 PMI 속보치",
-   "title_en": "Flash Services PMI",
-   "impact": "보통",
-   "forecast": "55.6",
-   "previous": "57.9",
-   "actual": ""
-  },
   {
    "key": "USD|CB Consumer Confidence|2026-11-25",
    "time": "2026-11-25T00:00:00+09:00",
