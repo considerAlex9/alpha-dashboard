@@ -1,18 +1,7 @@
 {
- "captured_at": "2026-12-03T08:07:29.942357+09:00",
+ "captured_at": "2026-12-03T09:13:12.617948+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "JPY|Bank Holiday|2026-11-23",
-   "time": "2026-11-23T09:00:00+09:00",
-   "country": "일본",
-   "title": "휴장 (공휴일)",
-   "title_en": "Bank Holiday",
-   "impact": "휴일",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
   {
    "key": "USD|Flash Manufacturing PMI|2026-11-23",
    "time": "2026-11-23T23:45:00+09:00",
