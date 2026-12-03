@@ -1,6 +1,121 @@
 {
  "editions": [
   {
+   "id": "2026-12-03-post",
+   "name": "장마감 브리핑",
+   "start": "2026-12-03T09:00:00+09:00",
+   "end": "2026-12-03T16:00:00+09:00",
+   "final": false,
+   "created_at": "2026-12-03T16:02:47.305137+09:00",
+   "post_count": 10,
+   "metrics": [
+    {
+     "label": "국고채 3년물",
+     "value": "3.765%",
+     "chg": "+3.3bp"
+    },
+    {
+     "label": "국고채 10년물",
+     "value": "3.956%",
+     "chg": "+3.0bp"
+    },
+    {
+     "label": "코스피",
+     "value": "5,518.27pt",
+     "chg": "+3.17%"
+    },
+    {
+     "label": "코스닥",
+     "value": "756.13pt",
+     "chg": "+3.27%"
+    }
+   ],
+   "cards": [
+    {
+     "title": "KOSDAQ 756.13pt +3.27%",
+     "bullets": [
+      "국내 증시는 외국인과 기관 동반 순매수에 상승 마감"
+     ],
+     "numbers": [
+      {
+       "label": "코스피",
+       "value": "5,518.27pt",
+       "chg": "+3.17%"
+      },
+      {
+       "label": "코스닥",
+       "value": "756.13pt",
+       "chg": "+3.27%"
+      }
+     ],
+     "link": "https://t.me/hanwhastrategy/29449",
+     "link_label": "텔레그램 원문",
+     "topic": "국내 증시",
+     "sources": [],
+     "time": "2026-12-03T15:59:15+09:00",
+     "rank": 0
+    },
+    {
+     "title": "코스피가 6거래일 연속 상승하며 위험선호 심리 확대된 가운데, 외국인의 국채선물 순매도 지속되며 금리 상승",
+     "bullets": [
+      "국고채 시장은 외국인 매도세 이어지며 약세 마감"
+     ],
+     "numbers": [
+      {
+       "label": "국고채 3년물",
+       "value": "3.765%",
+       "chg": "+3.3bp"
+      },
+      {
+       "label": "국고채 10년물",
+       "value": "3.956%",
+       "chg": "+3.0bp"
+      }
+     ],
+     "link": "https://t.me/hanwhastrategy/29448",
+     "link_label": "텔레그램 원문",
+     "topic": "채권",
+     "sources": [],
+     "time": "2026-12-03T15:59:02+09:00",
+     "rank": 0
+    },
+    {
+     "title": "테슬라, 차량용 AI 칩 ‘AI4.5’ 개발 취소… FSD 하드웨어 업그레이드 계획에 불확실성",
+     "bullets": [
+      "저전력 메모리로 바꾸는 과정에서 전송 속도가 문제",
+      "AI5·AI6의 차량용 저전력 버전 검토",
+      "후속 칩 결정 전까지는 AI4 생산 지속",
+      "출처: The Information"
+     ],
+     "numbers": [],
+     "link": "https://www.theinformation.com/articles/tesla-cancels-ai-chip-vehicles-leaving-gap-hardware-roadmap?rc=6d32l3",
+     "link_label": "theinformation.com",
+     "topic": "반도체·AI",
+     "sources": [],
+     "time": "2026-12-03T09:42:35+09:00",
+     "rank": 2
+    },
+    {
+     "title": "월가 주요 금융기관들이 2027년 말 S&P 500 목표 주가를 발표함",
+     "bullets": [
+      "도이치뱅크: 9,000 (+22.5%) • 골드만삭스: 8,700 (+18.5%) • 뱅크오브아메리카: 7,800 (+6.2%)"
+     ],
+     "numbers": [],
+     "link": "https://t.me/Jstockclass/15612",
+     "link_label": "텔레그램 원문",
+     "topic": null,
+     "sources": [
+      "골드만삭스",
+      "BofA"
+     ],
+     "time": "2026-12-03T12:06:44+09:00",
+     "rank": 3
+    }
+   ],
+   "refs": [],
+   "errors": []
+  },
+  {
    "id": "2026-12-03-pre",
    "name": "장전 브리핑",
    "start": "2026-12-02T19:00:00+09:00",
@@ -2763,150 +2878,7 @@
    ],
    "refs": [],
    "errors": []
-  },
-  {
-   "id": "2026-11-26-post",
-   "name": "장마감 브리핑",
-   "start": "2026-11-26T09:00:00+09:00",
-   "end": "2026-11-26T19:00:00+09:00",
-   "final": true,
-   "created_at": "2026-11-26T19:06:25.679782+09:00",
-   "post_count": 15,
-   "metrics": [
-    {
-     "label": "국고채 3년물",
-     "value": "3.622%",
-     "chg": "+4.5bp"
-    },
-    {
-     "label": "국고채 10년물",
-     "value": "3.790%",
-     "chg": "+3.6bp"
-    },
-    {
-     "label": "코스피",
-     "value": "4,711.21pt",
-     "chg": "+0.29%"
-    },
-    {
-     "label": "코스닥",
-     "value": "655.71pt",
-     "chg": "+0.78%"
-    }
-   ],
-   "cards": [
-    {
-     "title": "원/달러 환율: 1,342.7원 (-0.5원), 국고채 3년물: 3.622% (+3.9bp)",
-     "bullets": [
-      "코스피는 강세 마감. 전일 급락에 따른 저가매수세 유입되며 반등. 다만 금리 인상·관세·AI 우려 등 불확실성 지속되며 상승폭 제한",
-      "코스닥은 강세 마감. 로봇·엔터·바이오 중심으로 기관 순매수 유입되며 상승. 보로노이 등 바이오텍 강세에 코스피 대비 상승폭 확대",
-      "코스피: 외국인 -1,161억원, 개인 -10,435억원, 기관 +7,529억원(16시 KRX 기준)",
-      "코스피 업종: 오락·문화(+2.63%), 증권(+2.60%), 섬유·의류(+1.00%) 등 강세",
-      "특징주: 하이브(+4.97%)는 기간 매수세 집중되며 강세"
-     ],
-     "numbers": [
-      {
-       "label": "코스피",
-       "value": "4,711.21pt",
-       "chg": "+0.29%"
-      },
-      {
-       "label": "코스닥",
-       "value": "655.71pt",
-       "chg": "+0.78%"
-      }
-     ],
-     "link": "https://t.me/strategy_kis/14599",
-     "link_label": "텔레그램 원문",
-     "topic": "국내 증시",
-     "sources": [],
-     "time": "2026-11-26T17:16:24+09:00",
-     "rank": 0
-    },
-    {
-     "title": "KOSDAQ 655.71pt +0.78%",
-     "bullets": [
-      "국내 증시는 저가 매수세 유입에 상승 마감"
-     ],
-     "numbers": [
-      {
-       "label": "코스피",
-       "value": "4,711.21pt",
-       "chg": "+0.29%"
-      },
-      {
-       "label": "코스닥",
-       "value": "655.71pt",
-       "chg": "+0.78%"
-      }
-     ],
-     "link": "https://t.me/hanwhastrategy/29421",
-     "link_label": "텔레그램 원문",
-     "topic": "국내 증시",
-     "sources": [],
-     "time": "2026-11-26T15:55:57+09:00",
-     "rank": 0
-    },
-    {
-     "title": "국고채 10년물 3.790% +3.6bp",
-     "bullets": [
-      "국고채 시장은 한국은행 금통위 결과를 소화하며 약세 마감"
-     ],
-     "numbers": [
-      {
-       "label": "국고채 3년물",
-       "value": "3.622%",
-       "chg": "+4.5bp"
-      },
-      {
-       "label": "국고채 10년물",
-       "value": "3.790%",
-       "chg": "+3.6bp"
-      }
-     ],
-     "link": "https://t.me/hanwhastrategy/29420",
-     "link_label": "텔레그램 원문",
-     "topic": "채권",
-     "sources": [],
-     "time": "2026-11-26T15:55:40+09:00",
-     "rank": 0
-    },
-    {
-     "title": "시장 생각_2026.11.26 by 카이에",
-     "bullets": [
-      "1. 연준의 피봇 가능성",
-      "어제 발표된 10월 PCE는 +0.3%mom이며 여기에 적용된 가솔린 가격은 +0.8%",
-      "9월 PCE는 +0.5%였고, 가솔린 가격은 +9.2%였음",
-      "위 차트에서 알 수 있듯 PCE 수치는 가솔린 상승률과 매우 높은 상관관계를 가지고 움직임",
-      "두번째 차트에서 보듯, 11월 들어 원유가 급락했고 그에 따라 가솔린 가격도 약 -10% 급락",
-      "12월에 확인할 11월 PCE 지수는 아마 마이너스 전환의 가능성도 있음",
-      "한국의 미천한 나도 이 지표를 보고 있는데 연준에서 안 볼 리가 없음"
-     ],
-     "numbers": [],
-     "link": "https://t.me/cahier_de_market/11597",
-     "link_label": "텔레그램 원문",
-     "topic": "금리·연준",
-     "sources": [],
-     "time": "2026-11-26T09:08:06+09:00",
-     "rank": 2
-    },
-    {
-     "title": "오하이오, 주민 81%가 반대해도 데이터센터 가스발전소 승인",
-     "bullets": [
-      "출처: ohio capital journal, Cleanview"
-     ],
-     "numbers": [],
-     "link": "https://ohiocapitaljournal.com/2026/11/25/ohio-oks-gas-plant-for-data-centers-despite-local-voter-backlash/",
-     "link_label": "ohiocapitaljournal.com",
-     "topic": "반도체·AI",
-     "sources": [],
-     "time": "2026-11-26T18:25:02+09:00",
-     "rank": 3
-    }
-   ],
-   "refs": [],
-   "errors": []
   }
  ],
- "checked_at": "2026-12-03T15:18:14.360275+09:00"
+ "checked_at": "2026-12-03T16:02:47.305137+09:00"
 }
