@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-04T16:32:38.061380+09:00",
+ "captured_at": "2026-12-04T19:07:15.011356+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,54 @@
    "date": "2026-12-04",
    "filer": "한화에어로스페이스",
    "rcept_no": "20261204800005"
+  },
+  {
+   "code": "108490",
+   "name": "로보티즈",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-04",
+   "filer": "김세형",
+   "rcept_no": "20261204000656"
+  },
+  {
+   "code": "105560",
+   "name": "KB금융",
+   "side": "long",
+   "title": "주요사항보고서(상각형조건부자본증권발행결정)",
+   "category": "자금조달·희석",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-04",
+   "filer": "KB금융",
+   "rcept_no": "20261204000652"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-04",
+   "filer": "삼성물산",
+   "rcept_no": "20261204000637"
+  },
+  {
+   "code": "003160",
+   "name": "디아이",
+   "side": "long",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-04",
+   "filer": "박원호",
+   "rcept_no": "20261204000522"
   },
   {
    "code": "039490",
@@ -5389,18 +5437,6 @@
    "date": "2026-11-06",
    "filer": "LS전선",
    "rcept_no": "20261106000032"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-06",
-   "filer": "홍희일",
-   "rcept_no": "20261106000022"
   },
   {
    "code": "207940",
