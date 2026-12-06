@@ -1,73 +1,7 @@
 {
- "captured_at": "2026-12-04T19:08:07.899093+09:00",
+ "captured_at": "2026-12-07T08:03:43.417296+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "USD|CB Consumer Confidence|2026-11-25",
-   "time": "2026-11-25T00:00:00+09:00",
-   "country": "미국",
-   "title": "콘퍼런스보드 소비자신뢰",
-   "title_en": "CB Consumer Confidence",
-   "impact": "보통",
-   "forecast": "92.4",
-   "previous": "91.7",
-   "actual": ""
-  },
-  {
-   "key": "USD|Core PCE Price Index m/m|2026-11-25",
-   "time": "2026-11-25T22:30:00+09:00",
-   "country": "미국",
-   "title": "근원 PCE 물가 (전월 대비)",
-   "title_en": "Core PCE Price Index m/m",
-   "impact": "높음",
-   "forecast": "0.3%",
-   "previous": "0.3%",
-   "actual": ""
-  },
-  {
-   "key": "USD|Prelim GDP q/q|2026-11-25",
-   "time": "2026-11-25T22:30:00+09:00",
-   "country": "미국",
-   "title": "GDP 잠정치 (전분기 대비)",
-   "title_en": "Prelim GDP q/q",
-   "impact": "높음",
-   "forecast": "3.5%",
-   "previous": "3.4%",
-   "actual": ""
-  },
-  {
-   "key": "USD|Prelim GDP Price Index q/q|2026-11-25",
-   "time": "2026-11-25T22:30:00+09:00",
-   "country": "미국",
-   "title": "예비 GDP Price Index (전분기 대비)",
-   "title_en": "Prelim GDP Price Index q/q",
-   "impact": "보통",
-   "forecast": "2.3%",
-   "previous": "2.3%",
-   "actual": ""
-  },
-  {
-   "key": "USD|Unemployment Claims|2026-11-25",
-   "time": "2026-11-25T22:30:00+09:00",
-   "country": "미국",
-   "title": "주간 신규 실업수당 청구",
-   "title_en": "Unemployment Claims",
-   "impact": "보통",
-   "forecast": "201K",
-   "previous": "203K",
-   "actual": ""
-  },
-  {
-   "key": "USD|Bank Holiday|2026-11-26",
-   "time": "2026-11-26T22:00:00+09:00",
-   "country": "미국",
-   "title": "휴장 (공휴일)",
-   "title_en": "Bank Holiday",
-   "impact": "휴일",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
   {
    "key": "JPY|BOJ Gov Ueda Speaks|2026-11-30",
    "time": "2026-11-30T10:05:00+09:00",
@@ -165,6 +99,138 @@
    "impact": "보통",
    "forecast": "",
    "previous": "4.3%",
+   "actual": ""
+  },
+  {
+   "key": "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07",
+   "time": "2026-12-07T22:30:00+09:00",
+   "country": "유로존",
+   "title": "ECB 총재-Designate Hernandez de Cos 발언",
+   "title_en": "ECB President-Designate Hernandez de Cos Speaks",
+   "impact": "높음",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "EUR|Italian Bank Holiday|2026-12-08",
+   "time": "2026-12-08T16:03:00+09:00",
+   "country": "유로존",
+   "title": "이탈리아 휴장 (공휴일)",
+   "title_en": "Italian Bank Holiday",
+   "impact": "휴일",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "USD|Federal Funds Rate|2026-12-10",
+   "time": "2026-12-10T04:00:00+09:00",
+   "country": "미국",
+   "title": "미국 기준금리 결정",
+   "title_en": "Federal Funds Rate",
+   "impact": "높음",
+   "forecast": "4.25%",
+   "previous": "4.00%",
+   "actual": ""
+  },
+  {
+   "key": "USD|FOMC Economic Projections|2026-12-10",
+   "time": "2026-12-10T04:00:00+09:00",
+   "country": "미국",
+   "title": "FOMC 경제 전망",
+   "title_en": "FOMC Economic Projections",
+   "impact": "높음",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "USD|FOMC Statement|2026-12-10",
+   "time": "2026-12-10T04:00:00+09:00",
+   "country": "미국",
+   "title": "FOMC 성명서",
+   "title_en": "FOMC Statement",
+   "impact": "높음",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "USD|FOMC Press Conference|2026-12-10",
+   "time": "2026-12-10T04:30:00+09:00",
+   "country": "미국",
+   "title": "FOMC 기자회견",
+   "title_en": "FOMC Press Conference",
+   "impact": "높음",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "USD|Core CPI m/m|2026-12-10",
+   "time": "2026-12-10T22:30:00+09:00",
+   "country": "미국",
+   "title": "근원 소비자물가 (전월 대비)",
+   "title_en": "Core CPI m/m",
+   "impact": "높음",
+   "forecast": "0.2%",
+   "previous": "0.3%",
+   "actual": ""
+  },
+  {
+   "key": "USD|Core CPI y/y|2026-12-10",
+   "time": "2026-12-10T22:30:00+09:00",
+   "country": "미국",
+   "title": "근원 소비자물가 (전년 대비)",
+   "title_en": "Core CPI y/y",
+   "impact": "높음",
+   "forecast": "2.9%",
+   "previous": "2.6%",
+   "actual": ""
+  },
+  {
+   "key": "USD|CPI m/m|2026-12-10",
+   "time": "2026-12-10T22:30:00+09:00",
+   "country": "미국",
+   "title": "소비자물가 (전월 대비)",
+   "title_en": "CPI m/m",
+   "impact": "높음",
+   "forecast": "-0.1%",
+   "previous": "0.4%",
+   "actual": ""
+  },
+  {
+   "key": "USD|CPI y/y|2026-12-10",
+   "time": "2026-12-10T22:30:00+09:00",
+   "country": "미국",
+   "title": "소비자물가 (전년 대비)",
+   "title_en": "CPI y/y",
+   "impact": "높음",
+   "forecast": "3.7%",
+   "previous": "3.7%",
+   "actual": ""
+  },
+  {
+   "key": "GBP|GDP m/m|2026-12-11",
+   "time": "2026-12-11T16:00:00+09:00",
+   "country": "영국",
+   "title": "GDP (전월 대비)",
+   "title_en": "GDP m/m",
+   "impact": "높음",
+   "forecast": "0.1%",
+   "previous": "0.2%",
+   "actual": ""
+  },
+  {
+   "key": "USD|FOMC Member Waller Speaks|2026-12-12",
+   "time": "2026-12-12T04:00:00+09:00",
+   "country": "미국",
+   "title": "FOMC 위원 월러 발언",
+   "title_en": "FOMC Member Waller Speaks",
+   "impact": "보통",
+   "forecast": "",
+   "previous": "",
    "actual": ""
   }
  ]
