@@ -929,5 +929,24 @@
   "rank": 83,
   "score": 0.3926,
   "participants": 213
+ },
+ {
+  "date": "2026-12-07",
+  "captured_at": "2026-12-07T09:10:19.263417+09:00",
+  "price_as_of": "2026-12-07T00:00:31+00:00",
+  "nav": 95033776593.745,
+  "total_pnl": -4966223406.255005,
+  "total_pnl_pct": -0.04966223406255005,
+  "realized_pnl": -844444170.3737,
+  "unrealized_pnl": -3846023451.1106,
+  "max_drawdown_pct": -0.0718483,
+  "sharpe_ratio": -1.9624,
+  "long_mv": 29050090550.0,
+  "short_mv": 20887456250.0,
+  "net_exposure_pct": 0.08589192803411386,
+  "gross_exposure": 49937546800.0,
+  "rank": 82,
+  "score": 0.3933,
+  "participants": 213
  }
 ]
