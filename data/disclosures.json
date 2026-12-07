@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-07T10:01:00.171609+09:00",
+ "captured_at": "2026-12-07T10:17:46.610942+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "조회공시요구(풍문또는보도)",
+   "category": "조회공시·해명",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-07",
+   "filer": "유가증권시장본부",
+   "rcept_no": "20261207800248"
+  },
   {
    "code": "375500",
    "name": "DL이앤씨",
@@ -5401,18 +5413,6 @@
    "date": "2026-11-06",
    "filer": "손왕익",
    "rcept_no": "20261106000098"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-06",
-   "filer": "이병현",
-   "rcept_no": "20261106000093"
   },
   {
    "code": "062040",
