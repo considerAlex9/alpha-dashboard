@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-07T15:40:31.293441+09:00",
+ "captured_at": "2026-12-07T15:50:25.982324+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "조회공시요구(풍문또는보도)에대한답변(미확정)",
+   "category": "조회공시·해명",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-07",
+   "filer": "삼성전자",
+   "rcept_no": "20261207800533"
+  },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
@@ -37,6 +49,18 @@
    "date": "2026-12-07",
    "filer": "유가증권시장본부",
    "rcept_no": "20261207800248"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-07",
+   "filer": "키움증권",
+   "rcept_no": "20261207000229"
   },
   {
    "code": "039490",
