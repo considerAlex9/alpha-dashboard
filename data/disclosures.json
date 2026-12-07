@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-07T15:31:01.250582+09:00",
+ "captured_at": "2026-12-07T15:40:31.293441+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "side": "long",
+   "title": "최대주주등소유주식변동신고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-07",
+   "filer": "삼성바이오로직스",
+   "rcept_no": "20261207800519"
+  },
   {
    "code": "064400",
    "name": "LG씨엔에스",
