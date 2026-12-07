@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-07T15:50:25.982324+09:00",
+ "captured_at": "2026-12-07T16:06:58.999466+09:00",
  "days": 60,
  "items": [
   {
@@ -49,6 +49,18 @@
    "date": "2026-12-07",
    "filer": "유가증권시장본부",
    "rcept_no": "20261207800248"
+  },
+  {
+   "code": "095340",
+   "name": "ISC",
+   "side": "short",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-07",
+   "filer": "GICPrivateLimited",
+   "rcept_no": "20261207000257"
   },
   {
    "code": "039490",
@@ -5223,18 +5235,6 @@
    "rcept_no": "20261109000326"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-09",
-   "filer": "키움증권",
-   "rcept_no": "20261109000139"
-  },
-  {
    "code": "000150",
    "name": "두산",
    "side": "long",
@@ -5461,18 +5461,6 @@
    "date": "2026-11-06",
    "filer": "우준명",
    "rcept_no": "20261106000100"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-06",
-   "filer": "손왕익",
-   "rcept_no": "20261106000098"
   },
   {
    "code": "062040",
