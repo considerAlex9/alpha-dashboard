@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-07T15:00:45.826513+09:00",
+ "captured_at": "2026-12-07T15:17:35.954319+09:00",
  "days": 60,
  "items": [
   {
@@ -5211,18 +5211,6 @@
    "rcept_no": "20261109000091"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-09",
-   "filer": "키움증권",
-   "rcept_no": "20261109000076"
-  },
-  {
    "code": "005935",
    "name": "삼성전자우",
    "side": "long",
@@ -5413,18 +5401,6 @@
    "date": "2026-11-06",
    "filer": "송호영",
    "rcept_no": "20261106000193"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-06",
-   "filer": "키움증권",
-   "rcept_no": "20261106000190"
   },
   {
    "code": "012450",
