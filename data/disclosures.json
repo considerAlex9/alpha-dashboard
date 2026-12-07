@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-07T16:36:41.491481+09:00",
+ "captured_at": "2026-12-07T19:02:52.240595+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "263860",
+   "name": "지니언스",
+   "side": "short",
+   "title": "교환청구권행사",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-07",
+   "filer": "지니언스",
+   "rcept_no": "20261207900737"
+  },
   {
    "code": "095610",
    "name": "테스",
@@ -61,6 +73,30 @@
    "date": "2026-12-07",
    "filer": "유가증권시장본부",
    "rcept_no": "20261207800248"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-07",
+   "filer": "한정훈",
+   "rcept_no": "20261207000446"
+  },
+  {
+   "code": "095340",
+   "name": "ISC",
+   "side": "short",
+   "title": "[기재정정]반기보고서 (2026.06)",
+   "category": "정기보고서",
+   "important": false,
+   "correction": true,
+   "date": "2026-12-07",
+   "filer": "ISC",
+   "rcept_no": "20261207000429"
   },
   {
    "code": "095340",
@@ -5461,18 +5497,6 @@
    "date": "2026-11-06",
    "filer": "한화에어로스페이스",
    "rcept_no": "20261106000139"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-06",
-   "filer": "우준명",
-   "rcept_no": "20261106000100"
   },
   {
    "code": "062040",
