@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-08T19:07:23.999633+09:00",
+ "captured_at": "2026-12-09T08:03:14.746346+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
   {
@@ -119,6 +119,17 @@
    "title": "이탈리아 휴장 (공휴일)",
    "title_en": "Italian Bank Holiday",
    "impact": "휴일",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "USD|Treasury Sec Bessent Speaks|2026-12-08",
+   "time": "2026-12-08T23:30:00+09:00",
+   "country": "미국",
+   "title": "Treasury Sec 베선트 발언",
+   "title_en": "Treasury Sec Bessent Speaks",
+   "impact": "보통",
    "forecast": "",
    "previous": "",
    "actual": ""
