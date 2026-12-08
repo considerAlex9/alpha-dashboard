@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-08T10:51:04.384706+09:00",
+ "captured_at": "2026-12-08T11:00:53.968811+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "006400",
+   "name": "삼성SDI",
+   "side": "long",
+   "title": "최대주주등소유주식변동신고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-08",
+   "filer": "삼성SDI",
+   "rcept_no": "20261208800170"
+  },
   {
    "code": "263860",
    "name": "지니언스",
