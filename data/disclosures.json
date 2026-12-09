@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-09T16:35:45.778646+09:00",
+ "captured_at": "2026-12-09T19:02:16.713535+09:00",
  "days": 60,
  "items": [
   {
@@ -15,6 +15,30 @@
    "rcept_no": "20261209900388"
   },
   {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "주식소각결정(자회사의 주요경영사항)",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-09",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261209800748"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정(자회사의 주요경영사항)",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-09",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261209800746"
+  },
+  {
    "code": "005935",
    "name": "삼성전자우",
    "side": "long",
@@ -25,6 +49,18 @@
    "date": "2026-12-09",
    "filer": "삼성전자",
    "rcept_no": "20261209800598"
+  },
+  {
+   "code": "064350",
+   "name": "현대로템",
+   "side": "short",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-09",
+   "filer": "현대로템",
+   "rcept_no": "20261209800562"
   },
   {
    "code": "012450",
@@ -133,6 +169,18 @@
    "date": "2026-12-09",
    "filer": "삼성전자",
    "rcept_no": "20261209800008"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "투자설명서(일괄신고)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-09",
+   "filer": "키움증권",
+   "rcept_no": "20261209000426"
   },
   {
    "code": "039490",
@@ -4957,18 +5005,6 @@
    "date": "2026-11-12",
    "filer": "KB금융",
    "rcept_no": "20261112000614"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-12",
-   "filer": "키움증권",
-   "rcept_no": "20261112000490"
   },
   {
    "code": "028300",
