@@ -1,7 +1,31 @@
 {
- "captured_at": "2026-12-09T15:40:23.866265+09:00",
+ "captured_at": "2026-12-09T15:50:30.802179+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "347850",
+   "name": "디앤디파마텍",
+   "side": "long",
+   "title": "투자판단관련주요경영사항 (경구용 비만치료제 기술이전 계약 해지청구권 행사 통지)",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-09",
+   "filer": "디앤디파마텍",
+   "rcept_no": "20261209900388"
+  },
+  {
+   "code": "105560",
+   "name": "KB금융",
+   "side": "long",
+   "title": "기타경영사항(자율공시)",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-09",
+   "filer": "KB금융",
+   "rcept_no": "20261209800427"
+  },
   {
    "code": "105560",
    "name": "KB금융",
@@ -61,6 +85,18 @@
    "date": "2026-12-09",
    "filer": "삼성전자",
    "rcept_no": "20261209800008"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-09",
+   "filer": "키움증권",
+   "rcept_no": "20261209000315"
   },
   {
    "code": "039490",
