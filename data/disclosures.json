@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-09T14:01:35.231558+09:00",
+ "captured_at": "2026-12-09T14:19:28.096489+09:00",
  "days": 60,
  "items": [
   {
@@ -4885,30 +4885,6 @@
    "date": "2026-11-12",
    "filer": "HLB",
    "rcept_no": "20261112000429"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-12",
-   "filer": "키움증권",
-   "rcept_no": "20261112000405"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-12",
-   "filer": "키움증권",
-   "rcept_no": "20261112000393"
   },
   {
    "code": "003160",
