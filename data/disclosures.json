@@ -1,7 +1,31 @@
 {
- "captured_at": "2026-12-10T16:35:52.298957+09:00",
+ "captured_at": "2026-12-10T19:02:16.010373+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261210800942"
+  },
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261210800937"
+  },
   {
    "code": "051600",
    "name": "한전KPS",
@@ -25,6 +49,90 @@
    "date": "2026-12-10",
    "filer": "한화오션",
    "rcept_no": "20261210800145"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "이중현",
+   "rcept_no": "20261210000711"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "정명호",
+   "rcept_no": "20261210000703"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "서은일",
+   "rcept_no": "20261210000691"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "문종문",
+   "rcept_no": "20261210000678"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "최준구",
+   "rcept_no": "20261210000641"
+  },
+  {
+   "code": "440110",
+   "name": "파두",
+   "side": "long",
+   "title": "주식등의대량보유상황보고서(약식)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "J.P.MORGANSECURITIESPLC",
+   "rcept_no": "20261210000626"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "홍상기",
+   "rcept_no": "20261210000618"
   },
   {
    "code": "030200",
