@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-10T12:01:16.271657+09:00",
+ "captured_at": "2026-12-10T12:13:23.850890+09:00",
  "days": 60,
  "items": [
   {
@@ -4611,18 +4611,6 @@
    "rcept_no": "20261116000085"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "[기재정정]일괄신고서(파생결합증권-주가연계증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": true,
-   "date": "2026-11-16",
-   "filer": "키움증권",
-   "rcept_no": "20261116000080"
-  },
-  {
    "code": "095340",
    "name": "ISC",
    "side": "short",
@@ -4705,18 +4693,6 @@
    "date": "2026-11-13",
    "filer": "DL이앤씨",
    "rcept_no": "20261113800306"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "분기보고서 (2026.09)",
-   "category": "정기보고서",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-13",
-   "filer": "키움증권",
-   "rcept_no": "20261113001559"
   },
   {
    "code": "005935",
