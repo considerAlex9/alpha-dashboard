@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-10T15:40:38.266433+09:00",
+ "captured_at": "2026-12-10T15:50:34.283991+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,54 @@
    "date": "2026-12-10",
    "filer": "한화오션",
    "rcept_no": "20261210800145"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "김상욱",
+   "rcept_no": "20261210000495"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "이승준",
+   "rcept_no": "20261210000489"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "박민우",
+   "rcept_no": "20261210000482"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "투자설명서(일괄신고)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "키움증권",
+   "rcept_no": "20261210000478"
   },
   {
    "code": "030200",
