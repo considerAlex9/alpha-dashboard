@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-10T15:01:14.304610+09:00",
+ "captured_at": "2026-12-10T15:17:14.952392+09:00",
  "days": 60,
  "items": [
   {
@@ -4693,30 +4693,6 @@
    "date": "2026-11-16",
    "filer": "가온전선",
    "rcept_no": "20261116000241"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "[기재정정]일괄신고서(파생결합증권-상장지수증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": true,
-   "date": "2026-11-16",
-   "filer": "키움증권",
-   "rcept_no": "20261116000111"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "[기재정정]일괄신고서(기타파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": true,
-   "date": "2026-11-16",
-   "filer": "키움증권",
-   "rcept_no": "20261116000094"
   },
   {
    "code": "095340",
