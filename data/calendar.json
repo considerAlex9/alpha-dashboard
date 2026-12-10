@@ -1,18 +1,7 @@
 {
- "captured_at": "2026-12-10T09:18:23.655984+09:00",
+ "captured_at": "2026-12-10T10:13:58.674525+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "JPY|BOJ Gov Ueda Speaks|2026-11-30",
-   "time": "2026-11-30T10:05:00+09:00",
-   "country": "일본",
-   "title": "일본은행 총재 우에다 발언",
-   "title_en": "BOJ Gov Ueda Speaks",
-   "impact": "높음",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
   {
    "key": "USD|ISM Manufacturing PMI|2026-12-02",
    "time": "2026-12-02T00:00:00+09:00",
