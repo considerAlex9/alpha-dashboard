@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-10T15:31:03.837941+09:00",
+ "captured_at": "2026-12-10T15:40:38.266433+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,30 @@
    "date": "2026-12-10",
    "filer": "한화오션",
    "rcept_no": "20261210800145"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "장봉수",
+   "rcept_no": "20261210000472"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-10",
+   "filer": "이동철",
+   "rcept_no": "20261210000464"
   },
   {
    "code": "030200",
