@@ -1,7 +1,31 @@
 {
- "captured_at": "2026-12-11T09:00:30.480600+09:00",
+ "captured_at": "2026-12-11T09:12:49.320067+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "키움증권",
+   "rcept_no": "20261211000042"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "키움증권",
+   "rcept_no": "20261211000039"
+  },
   {
    "code": "010060",
    "name": "OCI홀딩스",
@@ -4381,30 +4405,6 @@
    "date": "2026-11-19",
    "filer": "J.P.MORGANSECURITIESPLC",
    "rcept_no": "20261119000315"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-19",
-   "filer": "국민연금공단",
-   "rcept_no": "20261119000279"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "[기재정정]특수관계인과의수익증권거래",
-   "category": "기타",
-   "important": false,
-   "correction": true,
-   "date": "2026-11-19",
-   "filer": "키움증권",
-   "rcept_no": "20261119000275"
   },
   {
    "code": "085910",
