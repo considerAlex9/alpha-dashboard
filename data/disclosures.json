@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-11T09:31:29.220698+09:00",
+ "captured_at": "2026-12-11T09:41:12.131884+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "정제민",
+   "rcept_no": "20261211000063"
+  },
   {
    "code": "039490",
    "name": "키움증권",
