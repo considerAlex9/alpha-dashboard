@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-11T10:13:29.533806+09:00",
+ "captured_at": "2026-12-11T10:20:54.389300+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "서상규",
+   "rcept_no": "20261211000092"
+  },
   {
    "code": "030200",
    "name": "KT",
