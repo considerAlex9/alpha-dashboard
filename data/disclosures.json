@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-11T15:16:49.907959+09:00",
+ "captured_at": "2026-12-11T15:21:02.251534+09:00",
  "days": 60,
  "items": [
   {
@@ -13,6 +13,18 @@
    "date": "2026-12-11",
    "filer": "네오티스",
    "rcept_no": "20261211900520"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "side": "short",
+   "title": "특수관계인과의내부거래",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "NAVER",
+   "rcept_no": "20261211000388"
   },
   {
    "code": "030200",
