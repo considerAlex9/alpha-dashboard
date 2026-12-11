@@ -1,7 +1,31 @@
 {
- "captured_at": "2026-12-11T09:41:12.131884+09:00",
+ "captured_at": "2026-12-11T09:51:12.209794+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "공유식",
+   "rcept_no": "20261211000076"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "오진성",
+   "rcept_no": "20261211000072"
+  },
   {
    "code": "030200",
    "name": "KT",
