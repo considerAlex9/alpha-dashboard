@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-11T14:19:31.479764+09:00",
+ "captured_at": "2026-12-11T14:21:20.408417+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "085910",
+   "name": "네오티스",
+   "side": "long",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "네오티스",
+   "rcept_no": "20261211900520"
+  },
   {
    "code": "039490",
    "name": "키움증권",
