@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-11T10:20:54.389300+09:00",
+ "captured_at": "2026-12-11T10:31:13.827881+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-11",
+   "filer": "키움증권",
+   "rcept_no": "20261211000100"
+  },
   {
    "code": "030200",
    "name": "KT",
