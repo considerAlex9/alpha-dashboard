@@ -1,62 +1,7 @@
 {
- "captured_at": "2026-12-14T19:02:51.955733+09:00",
+ "captured_at": "2026-12-15T08:08:17.173801+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "USD|Average Hourly Earnings m/m|2026-12-04",
-   "time": "2026-12-04T22:30:00+09:00",
-   "country": "미국",
-   "title": "시간당 임금 (전월 대비)",
-   "title_en": "Average Hourly Earnings m/m",
-   "impact": "높음",
-   "forecast": "0.3%",
-   "previous": "0.4%",
-   "actual": ""
-  },
-  {
-   "key": "USD|Non-Farm Employment Change|2026-12-04",
-   "time": "2026-12-04T22:30:00+09:00",
-   "country": "미국",
-   "title": "비농업 고용",
-   "title_en": "Non-Farm Employment Change",
-   "impact": "높음",
-   "forecast": "92K",
-   "previous": "165K",
-   "actual": ""
-  },
-  {
-   "key": "USD|Unemployment Rate|2026-12-04",
-   "time": "2026-12-04T22:30:00+09:00",
-   "country": "미국",
-   "title": "실업률",
-   "title_en": "Unemployment Rate",
-   "impact": "높음",
-   "forecast": "4.1%",
-   "previous": "4.1%",
-   "actual": ""
-  },
-  {
-   "key": "USD|Prelim UoM Consumer Sentiment|2026-12-05",
-   "time": "2026-12-05T00:00:00+09:00",
-   "country": "미국",
-   "title": "미시간대 소비자심리 (예비)",
-   "title_en": "Prelim UoM Consumer Sentiment",
-   "impact": "보통",
-   "forecast": "53.4",
-   "previous": "51.0",
-   "actual": ""
-  },
-  {
-   "key": "USD|Prelim UoM Inflation Expectations|2026-12-05",
-   "time": "2026-12-05T00:00:00+09:00",
-   "country": "미국",
-   "title": "미시간대 기대인플레이션 (예비)",
-   "title_en": "Prelim UoM Inflation Expectations",
-   "impact": "보통",
-   "forecast": "",
-   "previous": "4.3%",
-   "actual": ""
-  },
   {
    "key": "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07",
    "time": "2026-12-07T22:30:00+09:00",
@@ -229,7 +174,7 @@
    "title": "생산자물가 (전월 대비)",
    "title_en": "PPI m/m",
    "impact": "높음",
-   "forecast": "-0.2%",
+   "forecast": "-0.1%",
    "previous": "0.3%",
    "actual": ""
   },
@@ -284,7 +229,7 @@
    "title": "MPC 영국 기준금리 결정 Votes",
    "title_en": "MPC Official Bank Rate Votes",
    "impact": "높음",
-   "forecast": "6-0-3",
+   "forecast": "5-0-4",
    "previous": "9-0-0",
    "actual": ""
   },
@@ -328,7 +273,7 @@
    "title": "필라델피아 제조업 지수",
    "title_en": "Philly Fed Manufacturing Index",
    "impact": "보통",
-   "forecast": "11.8",
+   "forecast": "12.3",
    "previous": "6.3",
    "actual": ""
   },
