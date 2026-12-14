@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-14T16:12:46.502091+09:00",
+ "captured_at": "2026-12-14T16:35:41.336453+09:00",
  "days": 60,
  "items": [
   {
@@ -37,6 +37,30 @@
    "date": "2026-12-14",
    "filer": "예스티",
    "rcept_no": "20261214900361"
+  },
+  {
+   "code": "064350",
+   "name": "현대로템",
+   "side": "short",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-14",
+   "filer": "현대로템",
+   "rcept_no": "20261214800916"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-14",
+   "filer": "키움증권",
+   "rcept_no": "20261214800851"
   },
   {
    "code": "039490",
@@ -4513,18 +4537,6 @@
    "date": "2026-11-20",
    "filer": "키움증권",
    "rcept_no": "20261120000101"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-20",
-   "filer": "키움증권",
-   "rcept_no": "20261120000095"
   },
   {
    "code": "105560",
