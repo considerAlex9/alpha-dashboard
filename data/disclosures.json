@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-15T15:31:07.916115+09:00",
+ "captured_at": "2026-12-15T15:40:32.684047+09:00",
  "days": 60,
  "items": [
   {
@@ -61,6 +61,42 @@
    "date": "2026-12-15",
    "filer": "가온전선",
    "rcept_no": "20261215800200"
+  },
+  {
+   "code": "000150",
+   "name": "두산",
+   "side": "long",
+   "title": "특수관계인에대한출자",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-15",
+   "filer": "두산",
+   "rcept_no": "20261215000239"
+  },
+  {
+   "code": "000150",
+   "name": "두산",
+   "side": "long",
+   "title": "특수관계인과의내부거래",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-15",
+   "filer": "두산",
+   "rcept_no": "20261215000232"
+  },
+  {
+   "code": "000150",
+   "name": "두산",
+   "side": "long",
+   "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
+   "category": "합병·분할",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-15",
+   "filer": "두산",
+   "rcept_no": "20261215000229"
   },
   {
    "code": "005935",
