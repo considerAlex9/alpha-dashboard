@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-15T19:05:36.181852+09:00",
+ "captured_at": "2026-12-16T08:06:41.182015+09:00",
  "days": 60,
  "items": [
   {
@@ -8449,78 +8449,6 @@
    "date": "2026-10-19",
    "filer": "하나금융지주",
    "rcept_no": "20261019000037"
-  },
-  {
-   "code": "095340",
-   "name": "ISC",
-   "side": "short",
-   "title": "기업설명회(IR)개최",
-   "category": "IR·실적 예고",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-16",
-   "filer": "ISC",
-   "rcept_no": "20261016900141"
-  },
-  {
-   "code": "095340",
-   "name": "ISC",
-   "side": "short",
-   "title": "기업설명회(IR)개최",
-   "category": "IR·실적 예고",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-16",
-   "filer": "ISC",
-   "rcept_no": "20261016900140"
-  },
-  {
-   "code": "207940",
-   "name": "삼성바이오로직스",
-   "side": "long",
-   "title": "[기재정정]타법인주식및출자증권취득결정(종속회사의주요경영사항)",
-   "category": "합병·분할",
-   "important": true,
-   "correction": true,
-   "date": "2026-10-16",
-   "filer": "삼성바이오로직스",
-   "rcept_no": "20261016800441"
-  },
-  {
-   "code": "035420",
-   "name": "NAVER",
-   "side": "short",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-16",
-   "filer": "김성호",
-   "rcept_no": "20261016000318"
-  },
-  {
-   "code": "207940",
-   "name": "삼성바이오로직스",
-   "side": "long",
-   "title": "[기재정정]주요사항보고서(타법인주식및출자증권양수결정)",
-   "category": "합병·분할",
-   "important": true,
-   "correction": true,
-   "date": "2026-10-16",
-   "filer": "삼성바이오로직스",
-   "rcept_no": "20261016000163"
-  },
-  {
-   "code": "003160",
-   "name": "디아이",
-   "side": "long",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-16",
-   "filer": "J.P.MORGANSECURITIESPLC",
-   "rcept_no": "20261016000123"
   }
  ]
 }
