@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-15T10:01:22.751070+09:00",
+ "captured_at": "2026-12-15T10:14:25.443985+09:00",
  "days": 60,
  "items": [
   {
@@ -639,18 +639,6 @@
    "rcept_no": "20261210000409"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]일괄신고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": true,
-   "date": "2026-12-10",
-   "filer": "KB금융",
-   "rcept_no": "20261210000405"
-  },
-  {
    "code": "039490",
    "name": "키움증권",
    "side": "short",
@@ -877,30 +865,6 @@
    "date": "2026-12-09",
    "filer": "NAVER",
    "rcept_no": "20261209800458"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "기타경영사항(자율공시)",
-   "category": "주요 경영사항",
-   "important": true,
-   "correction": false,
-   "date": "2026-12-09",
-   "filer": "KB금융",
-   "rcept_no": "20261209800427"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-09",
-   "filer": "KB금융",
-   "rcept_no": "20261209800372"
   },
   {
    "code": "042660",
@@ -1357,18 +1321,6 @@
    "date": "2026-12-04",
    "filer": "김세형",
    "rcept_no": "20261204000656"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "주요사항보고서(상각형조건부자본증권발행결정)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": false,
-   "date": "2026-12-04",
-   "filer": "KB금융",
-   "rcept_no": "20261204000652"
   },
   {
    "code": "005935",
@@ -4143,18 +4095,6 @@
    "rcept_no": "20261123800122"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]상각형조건부자본증권발행결정(자회사의 주요경영사항)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-23",
-   "filer": "KB금융",
-   "rcept_no": "20261123800110"
-  },
-  {
    "code": "375500",
    "name": "DL이앤씨",
    "side": "short",
@@ -4395,30 +4335,6 @@
    "rcept_no": "20261120900120"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "대표이사(대표집행임원)변경(안내공시)",
-   "category": "최대주주·경영권",
-   "important": true,
-   "correction": false,
-   "date": "2026-11-20",
-   "filer": "KB금융",
-   "rcept_no": "20261120800745"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "임시주주총회결과",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-20",
-   "filer": "KB금융",
-   "rcept_no": "20261120800667"
-  },
-  {
    "code": "207940",
    "name": "삼성바이오로직스",
    "side": "long",
@@ -4573,18 +4489,6 @@
    "date": "2026-11-20",
    "filer": "키움증권",
    "rcept_no": "20261120000101"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "최대주주등소유주식변동신고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-19",
-   "filer": "KB금융",
-   "rcept_no": "20261119800497"
   },
   {
    "code": "042660",
@@ -4791,18 +4695,6 @@
    "rcept_no": "20261117800347"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]상각형조건부자본증권발행결정(자회사의 주요경영사항)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-17",
-   "filer": "KB금융",
-   "rcept_no": "20261117800231"
-  },
-  {
    "code": "030200",
    "name": "KT",
    "side": "short",
@@ -4813,18 +4705,6 @@
    "date": "2026-11-17",
    "filer": "케이티",
    "rcept_no": "20261117800141"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]일괄신고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": true,
-   "date": "2026-11-17",
-   "filer": "KB금융",
-   "rcept_no": "20261117000202"
   },
   {
    "code": "207940",
@@ -4897,18 +4777,6 @@
    "date": "2026-11-16",
    "filer": "삼성SDI",
    "rcept_no": "20261116002248"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "분기보고서 (2026.09)",
-   "category": "정기보고서",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-16",
-   "filer": "KB금융",
-   "rcept_no": "20261116002225"
   },
   {
    "code": "017670",
@@ -5559,18 +5427,6 @@
    "rcept_no": "20261112000647"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-12",
-   "filer": "KB금융",
-   "rcept_no": "20261112000614"
-  },
-  {
    "code": "028300",
    "name": "HLB",
    "side": "short",
@@ -5629,18 +5485,6 @@
    "date": "2026-11-12",
    "filer": "송기재",
    "rcept_no": "20261112000017"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "투자설명서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-12",
-   "filer": "KB금융",
-   "rcept_no": "20261112000011"
   },
   {
    "code": "263860",
@@ -5727,18 +5571,6 @@
    "rcept_no": "20261111800722"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]연결재무제표기준영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
-   "category": "실적",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-11",
-   "filer": "KB금융",
-   "rcept_no": "20261111800696"
-  },
-  {
    "code": "003230",
    "name": "삼양식품",
    "side": "short",
@@ -5749,42 +5581,6 @@
    "date": "2026-11-11",
    "filer": "삼양식품",
    "rcept_no": "20261111800605"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]연결재무제표기준영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
-   "category": "실적",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-11",
-   "filer": "KB금융",
-   "rcept_no": "20261111800585"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]연결재무제표기준영업(잠정)실적(공정공시)",
-   "category": "실적",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-11",
-   "filer": "KB금융",
-   "rcept_no": "20261111800559"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "벌금등의부과(자회사의 주요경영사항)",
-   "category": "소송·제재",
-   "important": true,
-   "correction": false,
-   "date": "2026-11-11",
-   "filer": "KB금융",
-   "rcept_no": "20261111800534"
   },
   {
    "code": "003230",
@@ -6205,42 +6001,6 @@
    "date": "2026-11-06",
    "filer": "삼성바이오로직스",
    "rcept_no": "20261106800008"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[발행조건확정]증권신고서(채무증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-06",
-   "filer": "KB금융",
-   "rcept_no": "20261106000453"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]증권신고서(채무증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": true,
-   "date": "2026-11-06",
-   "filer": "KB금융",
-   "rcept_no": "20261106000434"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "[기재정정]주요사항보고서(상각형조건부자본증권발행결정)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-06",
-   "filer": "KB금융",
-   "rcept_no": "20261106000401"
   },
   {
    "code": "012450",
@@ -6915,18 +6675,6 @@
    "rcept_no": "20261102000276"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "증권신고서(채무증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-02",
-   "filer": "KB금융",
-   "rcept_no": "20261102000262"
-  },
-  {
    "code": "042660",
    "name": "한화오션",
    "side": "short",
@@ -7155,42 +6903,6 @@
    "rcept_no": "20261029800777"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "상각형조건부자본증권발행결정(자회사의 주요경영사항)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "KB금융",
-   "rcept_no": "20261029800570"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "현금ㆍ현물배당결정",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "KB금융",
-   "rcept_no": "20261029800391"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "KB금융",
-   "rcept_no": "20261029800387"
-  },
-  {
    "code": "012450",
    "name": "한화에어로스페이스",
    "side": "short",
@@ -7201,42 +6913,6 @@
    "date": "2026-10-29",
    "filer": "한화에어로스페이스",
    "rcept_no": "20261029800352"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "연결재무제표기준영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
-   "category": "실적",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "KB금융",
-   "rcept_no": "20261029800350"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "연결재무제표기준영업(잠정)실적(공정공시)(자회사의 주요경영사항)",
-   "category": "실적",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "KB금융",
-   "rcept_no": "20261029800346"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "연결재무제표기준영업(잠정)실적(공정공시)",
-   "category": "실적",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "KB금융",
-   "rcept_no": "20261029800345"
   },
   {
    "code": "010060",
@@ -7309,18 +6985,6 @@
    "date": "2026-10-29",
    "filer": "하나금융지주",
    "rcept_no": "20261029000460"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "주요사항보고서(상각형조건부자본증권발행결정)",
-   "category": "자금조달·희석",
-   "important": true,
-   "correction": false,
-   "date": "2026-10-29",
-   "filer": "KB금융",
-   "rcept_no": "20261029000407"
   },
   {
    "code": "012450",
@@ -7417,30 +7081,6 @@
    "date": "2026-10-28",
    "filer": "SK텔레콤",
    "rcept_no": "20261028800090"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "의결권대리행사권유참고서류",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-28",
-   "filer": "KB금융",
-   "rcept_no": "20261028000453"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "주주총회소집공고",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-28",
-   "filer": "KB금융",
-   "rcept_no": "20261028000439"
   },
   {
    "code": "207940",
@@ -7695,18 +7335,6 @@
    "rcept_no": "20261026800380"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "최대주주등소유주식변동신고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-26",
-   "filer": "KB금융",
-   "rcept_no": "20261026800368"
-  },
-  {
    "code": "207940",
    "name": "삼성바이오로직스",
    "side": "long",
@@ -7897,18 +7525,6 @@
    "date": "2026-10-26",
    "filer": "한화오션",
    "rcept_no": "20261026000196"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "신탁계약에의한취득상황보고서",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-26",
-   "filer": "KB금융",
-   "rcept_no": "20261026000194"
   },
   {
    "code": "030200",
@@ -8271,18 +7887,6 @@
    "rcept_no": "20261021800343"
   },
   {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "최대주주등소유주식변동신고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-21",
-   "filer": "KB금융",
-   "rcept_no": "20261021800314"
-  },
-  {
    "code": "051600",
    "name": "한전KPS",
    "side": "short",
@@ -8545,18 +8149,6 @@
    "date": "2026-10-19",
    "filer": "하나금융지주",
    "rcept_no": "20261019000295"
-  },
-  {
-   "code": "105560",
-   "name": "KB금융",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-10-19",
-   "filer": "김성현",
-   "rcept_no": "20261019000211"
   },
   {
    "code": "064350",
