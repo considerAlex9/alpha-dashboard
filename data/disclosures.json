@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-16T11:01:12.911625+09:00",
+ "captured_at": "2026-12-16T11:17:14.205149+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,30 @@
    "date": "2026-12-16",
    "filer": "디앤디파마텍",
    "rcept_no": "20261216900187"
+  },
+  {
+   "code": "086790",
+   "name": "하나금융지주",
+   "side": "short",
+   "title": "기타경영사항(자율공시) (배당기준일 안내)",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "하나금융지주",
+   "rcept_no": "20261216800400"
+  },
+  {
+   "code": "086790",
+   "name": "하나금융지주",
+   "side": "short",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "하나금융지주",
+   "rcept_no": "20261216800390"
   },
   {
    "code": "064400",
