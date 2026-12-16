@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-16T11:21:25.706746+09:00",
+ "captured_at": "2026-12-16T11:31:41.048497+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,42 @@
    "date": "2026-12-16",
    "filer": "디앤디파마텍",
    "rcept_no": "20261216900187"
+  },
+  {
+   "code": "062040",
+   "name": "산일전기",
+   "side": "long",
+   "title": "현금ㆍ현물배당을위한주주명부폐쇄(기준일)결정",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "산일전기",
+   "rcept_no": "20261216800515"
+  },
+  {
+   "code": "062040",
+   "name": "산일전기",
+   "side": "long",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "산일전기",
+   "rcept_no": "20261216800512"
+  },
+  {
+   "code": "064400",
+   "name": "LG씨엔에스",
+   "side": "long",
+   "title": "기타경영사항(자율공시) (배당기준일 변경 안내)",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "LG씨엔에스",
+   "rcept_no": "20261216800436"
   },
   {
    "code": "086790",
