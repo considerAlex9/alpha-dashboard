@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-16T16:02:17.024998+09:00",
+ "captured_at": "2026-12-16T16:15:52.026672+09:00",
  "days": 60,
  "items": [
   {
@@ -61,6 +61,18 @@
    "date": "2026-12-16",
    "filer": "디앤디파마텍",
    "rcept_no": "20261216900187"
+  },
+  {
+   "code": "192650",
+   "name": "드림텍",
+   "side": "long",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "드림텍",
+   "rcept_no": "20261216801359"
   },
   {
    "code": "000150",
@@ -193,6 +205,66 @@
    "date": "2026-12-16",
    "filer": "한화오션",
    "rcept_no": "20261216800082"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "키움증권",
+   "rcept_no": "20261216000348"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "투자설명서(일괄신고)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "키움증권",
+   "rcept_no": "20261216000342"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "키움증권",
+   "rcept_no": "20261216000335"
+  },
+  {
+   "code": "003230",
+   "name": "삼양식품",
+   "side": "short",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "삼양라운드스퀘어",
+   "rcept_no": "20261216000331"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "키움증권",
+   "rcept_no": "20261216000327"
   },
   {
    "code": "030200",
@@ -4803,18 +4875,6 @@
    "rcept_no": "20261123000172"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-23",
-   "filer": "키움증권",
-   "rcept_no": "20261123000152"
-  },
-  {
    "code": "003160",
    "name": "디아이",
    "side": "long",
@@ -4825,18 +4885,6 @@
    "date": "2026-11-23",
    "filer": "J.P.MORGANSECURITIESPLC",
    "rcept_no": "20261123000074"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-23",
-   "filer": "키움증권",
-   "rcept_no": "20261123000063"
   },
   {
    "code": "440110",
@@ -4923,18 +4971,6 @@
    "rcept_no": "20261120000344"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "투자설명서(일괄신고)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-20",
-   "filer": "키움증권",
-   "rcept_no": "20261120000309"
-  },
-  {
    "code": "064400",
    "name": "LG씨엔에스",
    "side": "long",
@@ -4945,18 +4981,6 @@
    "date": "2026-11-20",
    "filer": "LG씨엔에스",
    "rcept_no": "20261120000300"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "투자설명서(일괄신고)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-20",
-   "filer": "키움증권",
-   "rcept_no": "20261120000293"
   },
   {
    "code": "263860",
