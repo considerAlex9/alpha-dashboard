@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-16T15:40:50.980544+09:00",
+ "captured_at": "2026-12-16T15:50:38.705672+09:00",
  "days": 60,
  "items": [
   {
@@ -61,6 +61,30 @@
    "date": "2026-12-16",
    "filer": "디앤디파마텍",
    "rcept_no": "20261216900187"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "풍문또는보도에대한해명(미확정)",
+   "category": "조회공시·해명",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "케이티",
+   "rcept_no": "20261216801212"
+  },
+  {
+   "code": "003230",
+   "name": "삼양식품",
+   "side": "short",
+   "title": "주주명부폐쇄기간또는기준일설정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "삼양식품",
+   "rcept_no": "20261216801206"
   },
   {
    "code": "003160",
@@ -157,6 +181,18 @@
    "date": "2026-12-16",
    "filer": "한화오션",
    "rcept_no": "20261216800082"
+  },
+  {
+   "code": "030200",
+   "name": "KT",
+   "side": "short",
+   "title": "특수관계인에대한출자",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "케이티",
+   "rcept_no": "20261216000295"
   },
   {
    "code": "039490",
