@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-16T16:36:52.629840+09:00",
+ "captured_at": "2026-12-16T19:06:47.610383+09:00",
  "days": 60,
  "items": [
   {
@@ -61,6 +61,42 @@
    "date": "2026-12-16",
    "filer": "디앤디파마텍",
    "rcept_no": "20261216900187"
+  },
+  {
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "side": "long",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-16",
+   "filer": "삼성바이오로직스",
+   "rcept_no": "20261216801930"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "side": "short",
+   "title": "[기재정정]타인에대한채무보증결정",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-16",
+   "filer": "NAVER",
+   "rcept_no": "20261216801844"
+  },
+  {
+   "code": "035420",
+   "name": "NAVER",
+   "side": "short",
+   "title": "[기재정정]장래사업ㆍ경영계획(공정공시)",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-16",
+   "filer": "NAVER",
+   "rcept_no": "20261216801757"
   },
   {
    "code": "353200",
@@ -229,6 +265,42 @@
    "date": "2026-12-16",
    "filer": "한화오션",
    "rcept_no": "20261216800082"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "투자설명서(일괄신고)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "키움증권",
+   "rcept_no": "20261216000412"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "키움증권",
+   "rcept_no": "20261216000397"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-16",
+   "filer": "키움증권",
+   "rcept_no": "20261216000392"
   },
   {
    "code": "039490",
@@ -4611,30 +4683,6 @@
    "rcept_no": "20261125000244"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "투자설명서(일괄신고)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-25",
-   "filer": "키움증권",
-   "rcept_no": "20261125000140"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-25",
-   "filer": "키움증권",
-   "rcept_no": "20261125000067"
-  },
-  {
    "code": "035420",
    "name": "NAVER",
    "side": "short",
@@ -4681,18 +4729,6 @@
    "date": "2026-11-24",
    "filer": "J.P.MORGANSECURITIESPLC",
    "rcept_no": "20261124000533"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-24",
-   "filer": "키움증권",
-   "rcept_no": "20261124000404"
   },
   {
    "code": "086790",
