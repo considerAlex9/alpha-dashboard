@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-17T15:17:40.550484+09:00",
+ "captured_at": "2026-12-17T15:21:23.444601+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "현금ㆍ현물배당결정",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-17",
+   "filer": "키움증권",
+   "rcept_no": "20261217800431"
+  },
   {
    "code": "039490",
    "name": "키움증권",
