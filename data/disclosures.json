@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-17T13:40:59.161051+09:00",
+ "captured_at": "2026-12-17T13:51:27.618850+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-17",
+   "filer": "키움증권",
+   "rcept_no": "20261217000260"
+  },
   {
    "code": "039490",
    "name": "키움증권",
