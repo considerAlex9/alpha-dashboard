@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-18T16:36:44.350518+09:00",
+ "captured_at": "2026-12-18T19:07:22.624693+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "003230",
+   "name": "삼양식품",
+   "side": "short",
+   "title": "최대주주등소유주식변동신고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-18",
+   "filer": "삼양식품",
+   "rcept_no": "20261218800804"
+  },
   {
    "code": "064350",
    "name": "현대로템",
@@ -49,6 +61,18 @@
    "date": "2026-12-18",
    "filer": "DL이앤씨",
    "rcept_no": "20261218800151"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "주식등의대량보유상황보고서(일반)",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-18",
+   "filer": "삼성물산",
+   "rcept_no": "20261218000460"
   },
   {
    "code": "207940",
@@ -6505,18 +6529,6 @@
    "date": "2026-11-10",
    "filer": "현대로템",
    "rcept_no": "20261110000360"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-10",
-   "filer": "김수진",
-   "rcept_no": "20261110000320"
   },
   {
    "code": "041830",
