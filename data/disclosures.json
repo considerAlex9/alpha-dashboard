@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-21T16:16:57.005320+09:00",
+ "captured_at": "2026-12-21T16:36:29.131202+09:00",
  "days": 60,
  "items": [
   {
@@ -37,6 +37,18 @@
    "date": "2026-12-21",
    "filer": "디아이",
    "rcept_no": "20261221800244"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-21",
+   "filer": "키움증권",
+   "rcept_no": "20261221000275"
   },
   {
    "code": "042660",
@@ -4453,18 +4465,6 @@
    "date": "2026-11-27",
    "filer": "HD현대일렉트릭",
    "rcept_no": "20261127001644"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-27",
-   "filer": "키움증권",
-   "rcept_no": "20261127001618"
   },
   {
    "code": "000150",
