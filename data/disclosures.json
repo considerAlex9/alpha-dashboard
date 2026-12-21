@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-21T15:31:14.897083+09:00",
+ "captured_at": "2026-12-21T15:40:42.364023+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,30 @@
    "date": "2026-12-21",
    "filer": "디아이",
    "rcept_no": "20261221800244"
+  },
+  {
+   "code": "042660",
+   "name": "한화오션",
+   "side": "short",
+   "title": "약관에의한금융거래시계열금융회사의거래상대방의공시",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-21",
+   "filer": "한화오션",
+   "rcept_no": "20261221000208"
+  },
+  {
+   "code": "042660",
+   "name": "한화오션",
+   "side": "short",
+   "title": "특수관계인과의보험거래",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-21",
+   "filer": "한화오션",
+   "rcept_no": "20261221000204"
   },
   {
    "code": "042660",
