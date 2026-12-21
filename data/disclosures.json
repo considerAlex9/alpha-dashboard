@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-21T14:01:23.970397+09:00",
+ "captured_at": "2026-12-21T14:15:10.226623+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "side": "short",
+   "title": "단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-21",
+   "filer": "한화에어로스페이스",
+   "rcept_no": "20261221800290"
+  },
   {
    "code": "003160",
    "name": "디아이",
