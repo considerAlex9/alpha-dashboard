@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-21T09:01:14.715618+09:00",
+ "captured_at": "2026-12-21T09:15:33.508522+09:00",
  "days": 60,
  "items": [
   {
@@ -25,18 +25,6 @@
    "date": "2026-12-18",
    "filer": "삼양식품",
    "rcept_no": "20261218800804"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "단일판매ㆍ공급계약체결",
-   "category": "계약·수주",
-   "important": true,
-   "correction": false,
-   "date": "2026-12-18",
-   "filer": "현대로템",
-   "rcept_no": "20261218800695"
   },
   {
    "code": "353200",
@@ -1215,18 +1203,6 @@
    "rcept_no": "20261214800919"
   },
   {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "주주명부폐쇄기간또는기준일설정",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-14",
-   "filer": "현대로템",
-   "rcept_no": "20261214800916"
-  },
-  {
    "code": "039490",
    "name": "키움증권",
    "side": "short",
@@ -1957,18 +1933,6 @@
    "date": "2026-12-09",
    "filer": "삼성전자",
    "rcept_no": "20261209800598"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "category": "계약·수주",
-   "important": true,
-   "correction": true,
-   "date": "2026-12-09",
-   "filer": "현대로템",
-   "rcept_no": "20261209800562"
   },
   {
    "code": "012450",
@@ -4431,18 +4395,6 @@
    "rcept_no": "20261127001442"
   },
   {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "증권발행실적보고서",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-27",
-   "filer": "키움증권",
-   "rcept_no": "20261127001302"
-  },
-  {
    "code": "005935",
    "name": "삼성전자우",
    "side": "long",
@@ -4477,18 +4429,6 @@
    "date": "2026-11-27",
    "filer": "정찬윤",
    "rcept_no": "20261127001023"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-27",
-   "filer": "현대로템",
-   "rcept_no": "20261127000985"
   },
   {
    "code": "005935",
@@ -4815,18 +4755,6 @@
    "rcept_no": "20261125800748"
   },
   {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "임시주주총회결과",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-25",
-   "filer": "현대로템",
-   "rcept_no": "20261125800220"
-  },
-  {
    "code": "042660",
    "name": "한화오션",
    "side": "short",
@@ -4921,18 +4849,6 @@
    "date": "2026-11-25",
    "filer": "한화에어로스페이스",
    "rcept_no": "20261125000526"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "주요사항보고서(자기주식처분결정)",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-25",
-   "filer": "현대로템",
-   "rcept_no": "20261125000244"
   },
   {
    "code": "035420",
@@ -5487,18 +5403,6 @@
    "rcept_no": "20261118000151"
   },
   {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "[기재정정]단일판매ㆍ공급계약체결",
-   "category": "계약·수주",
-   "important": true,
-   "correction": true,
-   "date": "2026-11-17",
-   "filer": "현대로템",
-   "rcept_no": "20261117800497"
-  },
-  {
    "code": "207940",
    "name": "삼성바이오로직스",
    "side": "long",
@@ -5713,18 +5617,6 @@
    "date": "2026-11-16",
    "filer": "삼양라운드스퀘어",
    "rcept_no": "20261116001289"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "분기보고서 (2026.09)",
-   "category": "정기보고서",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-16",
-   "filer": "현대로템",
-   "rcept_no": "20261116001138"
   },
   {
    "code": "085910",
@@ -6519,30 +6411,6 @@
    "rcept_no": "20261110000424"
   },
   {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "의결권대리행사권유참고서류",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-10",
-   "filer": "현대로템",
-   "rcept_no": "20261110000372"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "주주총회소집공고",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-10",
-   "filer": "현대로템",
-   "rcept_no": "20261110000360"
-  },
-  {
    "code": "041830",
    "name": "인바디",
    "side": "long",
@@ -6553,18 +6421,6 @@
    "date": "2026-11-10",
    "filer": "인바디",
    "rcept_no": "20261110000210"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "자기주식취득결과보고서",
-   "category": "자사주·배당",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-10",
-   "filer": "현대로템",
-   "rcept_no": "20261110000207"
   },
   {
    "code": "440110",
@@ -7429,18 +7285,6 @@
    "date": "2026-11-02",
    "filer": "국민연금공단",
    "rcept_no": "20261102000307"
-  },
-  {
-   "code": "064350",
-   "name": "현대로템",
-   "side": "short",
-   "title": "주식등의대량보유상황보고서(약식)",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-02",
-   "filer": "국민연금공단",
-   "rcept_no": "20261102000293"
   },
   {
    "code": "042660",

@@ -1,5 +1,20 @@
 [
  {
+  "id": 4242187,
+  "order_id": 52473,
+  "company_id": 1163,
+  "company_name": "Hyundai Rotem Company",
+  "company_symbol": "064350",
+  "side": "cover",
+  "quantity": 15100,
+  "price": 69374.5175,
+  "commission": 1047555.2141,
+  "fx_rate": 1.0,
+  "value_krw": 1047555214.1441,
+  "realized_pnl": 549114565.4059,
+  "created_at": "2026-12-21T00:03:18+00:00"
+ },
+ {
   "id": 3978388,
   "order_id": 50514,
   "company_id": 1564,
