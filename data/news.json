@@ -4,18 +4,130 @@
    "id": "2026-12-22-pre",
    "name": "장전 브리핑",
    "start": "2026-12-21T19:00:00+09:00",
-   "end": "2026-12-22T08:00:00+09:00",
-   "final": false,
-   "created_at": "2026-12-22T08:08:04.186440+09:00",
-   "post_count": 19,
+   "end": "2026-12-22T09:00:00+09:00",
+   "final": true,
+   "created_at": "2026-12-22T09:17:35.396507+09:00",
+   "post_count": 27,
    "metrics": [
     {
      "label": "미 10년물",
      "value": "5%",
      "chg": ""
+    },
+    {
+     "label": "미 국채 2년물",
+     "value": "4.854%",
+     "chg": "+4.3bp"
+    },
+    {
+     "label": "미 국채 10년물",
+     "value": "5.014%",
+     "chg": "+3.8bp"
+    },
+    {
+     "label": "다우",
+     "value": "49,799.83pt",
+     "chg": "+0.45%"
+    },
+    {
+     "label": "S&P500",
+     "value": "7,349.16pt",
+     "chg": "+0.66%"
+    },
+    {
+     "label": "나스닥",
+     "value": "25,017.28pt",
+     "chg": "+0.52%"
+    },
+    {
+     "label": "원/달러",
+     "value": "1,332.9원",
+     "chg": "-11.3원"
+    },
+    {
+     "label": "달러인덱스",
+     "value": "106.14pt",
+     "chg": "-0.16pt"
     }
    ],
    "cards": [
+    {
+     "title": "원/달러 환율 1,332.9원 -11.3원",
+     "bullets": [
+      "원/달러 환율은 수급 영향으로 하락 마감"
+     ],
+     "numbers": [
+      {
+       "label": "원/달러",
+       "value": "1,332.9원",
+       "chg": "-11.3원"
+      },
+      {
+       "label": "달러인덱스",
+       "value": "106.14pt",
+       "chg": "-0.16pt"
+      }
+     ],
+     "link": "https://t.me/hanwhastrategy/29528",
+     "link_label": "텔레그램 원문",
+     "topic": "환율",
+     "sources": [],
+     "time": "2026-12-22T08:09:37+09:00",
+     "rank": 0
+    },
+    {
+     "title": "나스닥지수 25,017.28pt +0.52%",
+     "bullets": [
+      "뉴욕 증시는 대형 기술주 강세에 상승 마감"
+     ],
+     "numbers": [
+      {
+       "label": "다우",
+       "value": "49,799.83pt",
+       "chg": "+0.45%"
+      },
+      {
+       "label": "S&P500",
+       "value": "7,349.16pt",
+       "chg": "+0.66%"
+      },
+      {
+       "label": "나스닥",
+       "value": "25,017.28pt",
+       "chg": "+0.52%"
+      }
+     ],
+     "link": "https://t.me/hanwhastrategy/29527",
+     "link_label": "텔레그램 원문",
+     "topic": "미국 증시",
+     "sources": [],
+     "time": "2026-12-22T08:09:14+09:00",
+     "rank": 0
+    },
+    {
+     "title": "미 국채 10년물 5.014% +3.8bp",
+     "bullets": [
+      "미 국채 시장은 위험자산 선호 심리에 약세 마감"
+     ],
+     "numbers": [
+      {
+       "label": "미 국채 2년물",
+       "value": "4.854%",
+       "chg": "+4.3bp"
+      },
+      {
+       "label": "미 국채 10년물",
+       "value": "5.014%",
+       "chg": "+3.8bp"
+      }
+     ],
+     "link": "https://t.me/hanwhastrategy/29526",
+     "link_label": "텔레그램 원문",
+     "topic": "금리·연준",
+     "sources": [],
+     "time": "2026-12-22T08:08:56+09:00",
+     "rank": 0
+    },
     {
      "title": "한국 증시 관련 수치: 매물 소화 과정 속 외국인 현물 수급 주목",
      "bullets": [
@@ -72,6 +184,25 @@
      ],
      "time": "2026-12-22T06:23:26+09:00",
      "rank": 1
+    },
+    {
+     "title": "오픈AI, 사이버보안 특화 모델 GPT-6.2 Cyber 출시 및 Daybreak 접근 확대",
+     "bullets": [
+      ": 취약점 발견, 익스플로잇 개발, 보안 패치 및 자체 패치의 우회 가능성 검증에 특화된 GPT-6.2 Cyber 출시",
+      ": 일부 Daybreak Red 고객에게 GPT-6.2 Cyber 제공(아마존 Bedrock 포함). 전체 Red 고객에게 응답 거부를 줄인 GPT-6.3 Astra 제공",
+      ": ExploitBench Plus에서 GPT-6.2 Cyber의 임의 코드 실행 성공률은 82.7%로 GPT-6.3 Astra(71.2%), Gemini Titanium(63.5%), Claude Mythos 5.2(36.5%) 상회",
+      ": GPT-6.2 Cyber와 GPT-6.3 Astra 모두 ExploitGym에서 75% 이상, Binary ExploitBench에서 90% 이상의 성공률 기록",
+      ": 공격적 보안 작업에 대한 모델별 접근 권한 차등화",
+      ": 특히 소스 코드 없이 컴파일된 바이너리 및 펌웨어를 직접 분석하고 패치하는 역량 강조. 자체 에뮬레이터 구축 및 실제 물리적 기기에서의 패치 검증도 가능",
+      ": 영국 AI 보안연구소가 당초 2027년 말까지 해결되지 않을 것으로 예상했던 Zero Energy 평가에서 안전장치를 해제한 GPT-6.2 Astra와 GPT-6 Astra 모두 100% 성공률 기록"
+     ],
+     "numbers": [],
+     "link": "https://openai.com/index/introducing-gpt-6-2-cyber",
+     "link_label": "openai.com",
+     "topic": null,
+     "sources": [],
+     "time": "2026-12-22T08:47:18+09:00",
+     "rank": 2
     },
     {
      "title": "특징 종목: 램리서치, AMD, 퀄컴 하락 Vs. 알파벳, MS, 아마존, GM",
@@ -221,6 +352,19 @@
      "sources": [],
      "time": "2026-12-21T19:52:22+09:00",
      "rank": 2
+    },
+    {
+     "title": "Agentic Coding에서",
+     "bullets": [
+      "Opus 5.6이 압도적이고, Sonnet 5.6조차 6.3 Astra보다 높은 결과"
+     ],
+     "numbers": [],
+     "link": "https://t.me/cahier_de_market/11973",
+     "link_label": "텔레그램 원문",
+     "topic": null,
+     "sources": [],
+     "time": "2026-12-22T08:27:09+09:00",
+     "rank": 3
     },
     {
      "title": "Claude Opus 5.6은 지능 지수의 9개 평가 중 3개에서 선두를 차지하며 코딩 분야에서 새로운 최고 기록을 세웠다. 최대 노력 수준에서",
@@ -2946,5 +3090,5 @@
    "errors": []
   }
  ],
- "checked_at": "2026-12-22T08:08:04.186440+09:00"
+ "checked_at": "2026-12-22T09:17:35.396507+09:00"
 }
