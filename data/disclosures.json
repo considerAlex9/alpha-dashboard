@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-23T16:12:56.250653+09:00",
+ "captured_at": "2026-12-23T16:32:40.731102+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "side": "short",
+   "title": "타인에대한채무보증결정",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-23",
+   "filer": "한화에어로스페이스",
+   "rcept_no": "20261223800658"
+  },
   {
    "code": "010060",
    "name": "OCI홀딩스",
@@ -25,6 +37,30 @@
    "date": "2026-12-23",
    "filer": "삼성바이오로직스",
    "rcept_no": "20261223800003"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-23",
+   "filer": "키움증권",
+   "rcept_no": "20261223000608"
+  },
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "side": "short",
+   "title": "주요사항보고서(자기주식처분결정)",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-23",
+   "filer": "한화에어로스페이스",
+   "rcept_no": "20261223000583"
   },
   {
    "code": "012450",
@@ -3601,18 +3637,6 @@
    "date": "2026-12-01",
    "filer": "키움증권",
    "rcept_no": "20261201000221"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(기타파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-01",
-   "filer": "키움증권",
-   "rcept_no": "20261201000220"
   },
   {
    "code": "005935",
