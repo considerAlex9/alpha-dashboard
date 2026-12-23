@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-23T14:41:13.417470+09:00",
+ "captured_at": "2026-12-23T14:51:13.758649+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "010060",
+   "name": "OCI홀딩스",
+   "side": "long",
+   "title": "금전대여결정",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-23",
+   "filer": "OCI홀딩스",
+   "rcept_no": "20261223800391"
+  },
   {
    "code": "207940",
    "name": "삼성바이오로직스",
