@@ -1160,21 +1160,21 @@
  },
  {
   "date": "2026-12-23",
-  "captured_at": "2026-12-23T16:30:43.261142+09:00",
-  "price_as_of": "2026-12-23T07:30:32+00:00",
+  "captured_at": "2026-12-23T19:00:27.230774+09:00",
+  "price_as_of": "2026-12-23T07:50:31+00:00",
   "nav": 94457996162.0146,
   "total_pnl": -5542003837.985397,
   "total_pnl_pct": -0.05542003837985397,
   "realized_pnl": -549654737.3372,
   "unrealized_pnl": -4713825545.6606,
   "max_drawdown_pct": -0.0718483,
-  "sharpe_ratio": -1.7185,
+  "sharpe_ratio": -1.7756,
   "long_mv": 27169654250.0,
   "short_mv": 20252692400.0,
   "net_exposure_pct": 0.0732279122048705,
   "gross_exposure": 47422346650.0,
-  "rank": 71,
-  "score": 0.3375,
+  "rank": 73,
+  "score": 0.3077,
   "participants": 213
  }
 ]

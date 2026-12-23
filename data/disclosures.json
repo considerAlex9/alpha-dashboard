@@ -1,7 +1,31 @@
 {
- "captured_at": "2026-12-23T16:32:40.731102+09:00",
+ "captured_at": "2026-12-23T19:05:33.423078+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-23",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261223800872"
+  },
+  {
+   "code": "012450",
+   "name": "한화에어로스페이스",
+   "side": "short",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-23",
+   "filer": "한화에어로스페이스",
+   "rcept_no": "20261223800731"
+  },
   {
    "code": "012450",
    "name": "한화에어로스페이스",
@@ -37,6 +61,18 @@
    "date": "2026-12-23",
    "filer": "삼성바이오로직스",
    "rcept_no": "20261223800003"
+  },
+  {
+   "code": "440110",
+   "name": "파두",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-23",
+   "filer": "정상용",
+   "rcept_no": "20261223000681"
   },
   {
    "code": "039490",
