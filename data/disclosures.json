@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-24T16:32:14.134406+09:00",
+ "captured_at": "2026-12-24T19:07:12.551258+09:00",
  "days": 60,
  "items": [
   {
@@ -18,6 +18,18 @@
    "code": "375500",
    "name": "DL이앤씨",
    "side": "short",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224800691"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
    "title": "투자판단관련주요경영사항",
    "category": "주요 경영사항",
    "important": true,
@@ -30,6 +42,90 @@
    "code": "375500",
    "name": "DL이앤씨",
    "side": "short",
+   "title": "특수관계인과의내부거래",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224000655"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "[기재정정]특수관계인과의내부거래",
+   "category": "기타",
+   "important": false,
+   "correction": true,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224000654"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "동일인등출자계열회사와의상품ㆍ용역거래",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224000652"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "독립이사의선임ㆍ해임또는중도퇴임에관한신고",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224000651"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "키움증권",
+   "rcept_no": "20261224000557"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "키움증권",
+   "rcept_no": "20261224000553"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "키움증권",
+   "rcept_no": "20261224000551"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
    "title": "신탁계약해지결과보고서",
    "category": "기타",
    "important": false,
@@ -37,6 +133,18 @@
    "date": "2026-12-24",
    "filer": "DL이앤씨",
    "rcept_no": "20261224000539"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "주요사항보고서(자기주식취득신탁계약해지결정)",
+   "category": "자사주·배당",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224000538"
   },
   {
    "code": "039490",
@@ -3469,42 +3577,6 @@
    "date": "2026-12-02",
    "filer": "키움증권",
    "rcept_no": "20261202000197"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "투자설명서(일괄신고)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-02",
-   "filer": "키움증권",
-   "rcept_no": "20261202000194"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "투자설명서(일괄신고)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-02",
-   "filer": "키움증권",
-   "rcept_no": "20261202000156"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-02",
-   "filer": "키움증권",
-   "rcept_no": "20261202000088"
   },
   {
    "code": "005935",
