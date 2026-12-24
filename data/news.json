@@ -1,6 +1,33 @@
 {
  "editions": [
   {
+   "id": "2026-12-24-post",
+   "name": "장마감 브리핑",
+   "start": "2026-12-24T09:00:00+09:00",
+   "end": "2026-12-24T16:00:00+09:00",
+   "final": false,
+   "created_at": "2026-12-24T16:07:14.087609+09:00",
+   "post_count": 2,
+   "metrics": [],
+   "cards": [
+    {
+     "title": "삼성전기의 반도체 유리기판, Broadcom의 초기 신뢰성 평가 통과 (중국언론 인용)",
+     "bullets": [
+      "삼성전기가 개발한 반도체 유리기판이 미국 Broadcom의 초기 신뢰성 평가를 통과"
+     ],
+     "numbers": [],
+     "link": "https://t.me/cahier_de_market/12022",
+     "link_label": "텔레그램 원문",
+     "topic": "반도체·AI",
+     "sources": [],
+     "time": "2026-12-24T15:48:58+09:00",
+     "rank": 3
+    }
+   ],
+   "refs": [],
+   "errors": []
+  },
+  {
    "id": "2026-12-24-pre",
    "name": "장전 브리핑",
    "start": "2026-12-23T19:00:00+09:00",
@@ -2576,180 +2603,7 @@
    ],
    "refs": [],
    "errors": []
-  },
-  {
-   "id": "2026-12-17-post",
-   "name": "장마감 브리핑",
-   "start": "2026-12-17T09:00:00+09:00",
-   "end": "2026-12-17T19:00:00+09:00",
-   "final": true,
-   "created_at": "2026-12-17T19:02:53.394571+09:00",
-   "post_count": 13,
-   "metrics": [
-    {
-     "label": "국고채 3년물",
-     "value": "3.517%",
-     "chg": "+5.2bp"
-    },
-    {
-     "label": "국고채 10년물",
-     "value": "3.648%",
-     "chg": "+8.1bp"
-    },
-    {
-     "label": "코스피",
-     "value": "5,153.66pt",
-     "chg": "+2.26%"
-    },
-    {
-     "label": "코스닥",
-     "value": "743.46pt",
-     "chg": "+1.49%"
-    }
-   ],
-   "cards": [
-    {
-     "title": "원/달러 환율: 1,344.8원 (-5.2원), 국고채 3년물: 3.510% (+3.5bp)",
-     "bullets": [
-      "코스피는 강세 마감. 대중 반도체 수출규제 완화 기대와 마이크론·애플 공급계약에 투자심리 개선. 기관 순매수에 반도체 중심 상승",
-      "코스닥은 강세 마감. 소부장·바이오 중심으로 외국인·기관 매수세 유입. 양자보안 등 개별 테마 강세에도 코스피 대비 상승폭 제한",
-      "코스피: 외국인 -4,822억원, 개인 -3,768억원, 기관 +8,374억원(16시 KRX 기준)",
-      "코스피 업종: 보험(+7.07%), 증권(+3.17%), 전기·전자(+3.12%) 등 강세",
-      "특징주: 현대해상(+15.14%)은 해약환급금준비금 제도 완화 기대에 급등"
-     ],
-     "numbers": [
-      {
-       "label": "코스피",
-       "value": "5,153.66pt",
-       "chg": "+2.26%"
-      },
-      {
-       "label": "코스닥",
-       "value": "743.46pt",
-       "chg": "+1.49%"
-      }
-     ],
-     "link": "https://t.me/strategy_kis/14726",
-     "link_label": "텔레그램 원문",
-     "topic": "국내 증시",
-     "sources": [],
-     "time": "2026-12-17T16:57:27+09:00",
-     "rank": 0
-    },
-    {
-     "title": "애플과 마이크론의 85억 달러 메모리 공급 계약 보도에 반도체 업종 강세",
-     "bullets": [
-      "국내 증시는 반도체 강세와 기관 매수세에 상승 마감"
-     ],
-     "numbers": [
-      {
-       "label": "코스피",
-       "value": "5,153.66pt",
-       "chg": "+2.26%"
-      },
-      {
-       "label": "코스닥",
-       "value": "743.46pt",
-       "chg": "+1.49%"
-      }
-     ],
-     "link": "https://t.me/hanwhastrategy/29509",
-     "link_label": "텔레그램 원문",
-     "topic": "국내 증시",
-     "sources": [],
-     "time": "2026-12-17T15:50:04+09:00",
-     "rank": 0
-    },
-    {
-     "title": "국고채 10년물 3.648% +8.1bp",
-     "bullets": [
-      "국고채 시장은 대외 금리와 정책 영향으로 약세 마감"
-     ],
-     "numbers": [
-      {
-       "label": "국고채 3년물",
-       "value": "3.517%",
-       "chg": "+5.2bp"
-      },
-      {
-       "label": "국고채 10년물",
-       "value": "3.648%",
-       "chg": "+8.1bp"
-      }
-     ],
-     "link": "https://t.me/hanwhastrategy/29508",
-     "link_label": "텔레그램 원문",
-     "topic": "금리·연준",
-     "sources": [],
-     "time": "2026-12-17T15:49:47+09:00",
-     "rank": 0
-    },
-    {
-     "title": "마이클 델 델 테크놀로지스 CEO",
-     "bullets": [
-      "최근 양자내성암호가 뉴스에서 자주 다뤄지고 있지만, 우리 모두는 이런 날이 올 것이라는 사실을 알고 있었음",
-      "이제 AI는 그 누구도 패치를 적용할 수 있는 속도보다 더 빠르게 소프트웨어 취약점을 찾아내고 있음",
-      "지난 7월 JP모건의 연구에 따르면, 산업용 네트워크 하드웨어 중 패치가 가능한 비율은 55~65%에 불과한 것으로 추정됨",
-      "아직 대응에 나서지 않았다면, 지금이 행동에 나서야 할 때임"
-     ],
-     "numbers": [],
-     "link": "https://t.me/cahier_de_market/11915",
-     "link_label": "텔레그램 원문",
-     "topic": null,
-     "sources": [
-      "JP모건",
-      "JP모건의 연구"
-     ],
-     "time": "2026-12-17T12:51:49+09:00",
-     "rank": 2
-    },
-    {
-     "title": "Arm · Anthropic 휴머노이드와 에이전트 연결 표준 수립",
-     "bullets": [
-      "Arm, Anthropic, HHMI Janelia Research Campus가 AI 에이전트와 물리적 기기를 표준화된 방식으로 안전하게 연결하는 MHS를 공동 확장하고 오픈소스화를 추진한다고 발표",
-      "기존에는 제조사마다 인터페이스와 제어 방식이 달라 AI 에이전트를 물리적 장비에 연결하려면 개별 맞춤형 통합 작업이 필요했는데 MHS는 특정 AI 모델에 종속되지 않는 공통 규격을 지원함",
-      "아마존 AWS는 오픈소스 툴킷인 Strands Agents에 네이티브 MHS 지원을 추가해 Amazon Bedrock AgentCore, AWS IoT Core와 연동하기로 했음"
-     ],
-     "numbers": [],
-     "link": "https://newsroom.arm.com/news/arm-anthropic-model-hardware-standard",
-     "link_label": "newsroom.arm.com",
-     "topic": null,
-     "sources": [],
-     "time": "2026-12-17T09:57:32+09:00",
-     "rank": 2
-    },
-    {
-     "title": "SK hynix, 차세대 HBM 설계 플랫폼 STCO 출시…소자 수준과 AI 시스템 연결 (중국언론 인용)",
-     "bullets": [
-      "SK hynix가 메모리 칩의 기초 물리적 파라미터와 AI 서버의 실제 성능을 직접 연결하는 STCO 플랫폼을 출시함"
-     ],
-     "numbers": [],
-     "link": "https://wallstreetcn.com/articles/3788317#from=ios",
-     "link_label": "wallstreetcn.com",
-     "topic": "반도체·AI",
-     "sources": [],
-     "time": "2026-12-17T15:53:04+09:00",
-     "rank": 3
-    },
-    {
-     "title": "Matthew Prince(클라우드플레어 CEO)",
-     "bullets": [
-      "며칠 전 86억달러 계약 발표 컨콜에서"
-     ],
-     "numbers": [],
-     "link": "https://t.me/cahier_de_market/11910",
-     "link_label": "텔레그램 원문",
-     "topic": null,
-     "sources": [
-      "저희 추정"
-     ],
-     "time": "2026-12-17T09:43:58+09:00",
-     "rank": 3
-    }
-   ],
-   "refs": [],
-   "errors": []
   }
  ],
- "checked_at": "2026-12-24T15:17:41.563398+09:00"
+ "checked_at": "2026-12-24T16:07:14.087609+09:00"
 }
