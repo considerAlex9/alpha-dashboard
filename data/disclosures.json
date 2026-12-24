@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-24T16:12:35.118583+09:00",
+ "captured_at": "2026-12-24T16:32:14.134406+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,18 @@
    "date": "2026-12-24",
    "filer": "DL이앤씨",
    "rcept_no": "20261224800094"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "신탁계약해지결과보고서",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224000539"
   },
   {
    "code": "039490",
