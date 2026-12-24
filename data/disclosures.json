@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-24T10:13:23.524607+09:00",
+ "captured_at": "2026-12-24T10:21:25.105327+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "투자판단관련주요경영사항",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261224800094"
+  },
   {
    "code": "375500",
    "name": "DL이앤씨",
