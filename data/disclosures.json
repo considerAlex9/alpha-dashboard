@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-24T14:51:21.093791+09:00",
+ "captured_at": "2026-12-24T15:01:37.443988+09:00",
  "days": 60,
  "items": [
   {
@@ -25,6 +25,30 @@
    "date": "2026-12-24",
    "filer": "DL이앤씨",
    "rcept_no": "20261224800094"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "키움증권",
+   "rcept_no": "20261224000337"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "투자설명서(일괄신고)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-24",
+   "filer": "키움증권",
+   "rcept_no": "20261224000333"
   },
   {
    "code": "039490",
