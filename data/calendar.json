@@ -1,18 +1,7 @@
 {
- "captured_at": "2026-12-25T15:12:55.721445+09:00",
+ "captured_at": "2026-12-25T16:07:07.768346+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "GBP|Unemployment Rate|2026-12-15",
-   "time": "2026-12-15T16:00:00+09:00",
-   "country": "영국",
-   "title": "실업률",
-   "title_en": "Unemployment Rate",
-   "impact": "높음",
-   "forecast": "4.6%",
-   "previous": "4.6%",
-   "actual": ""
-  },
   {
    "key": "USD|Core PPI m/m|2026-12-15",
    "time": "2026-12-15T22:30:00+09:00",
