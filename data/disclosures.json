@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-28T12:01:30.069181+09:00",
+ "captured_at": "2026-12-28T12:18:11.494262+09:00",
  "days": 60,
  "items": [
   {
@@ -49,6 +49,18 @@
    "date": "2026-12-28",
    "filer": "디아이",
    "rcept_no": "20261228800116"
+  },
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-28",
+   "filer": "김경륜",
+   "rcept_no": "20261228000181"
   },
   {
    "code": "440110",
@@ -6841,18 +6853,6 @@
    "date": "2026-11-11",
    "filer": "J.P.MORGANSECURITIESPLC",
    "rcept_no": "20261111000123"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-   "category": "지분 변동",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-11",
-   "filer": "이시영",
-   "rcept_no": "20261111000113"
   },
   {
    "code": "122640",
