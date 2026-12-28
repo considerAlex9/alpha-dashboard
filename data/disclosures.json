@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-28T09:01:06.163359+09:00",
+ "captured_at": "2026-12-28T09:18:12.179429+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "095340",
+   "name": "ISC",
+   "side": "short",
+   "title": "[기재정정]연결재무제표기준영업실적등에대한전망(공정공시)",
+   "category": "실적",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-28",
+   "filer": "ISC",
+   "rcept_no": "20261228900043"
+  },
   {
    "code": "440110",
    "name": "파두",
