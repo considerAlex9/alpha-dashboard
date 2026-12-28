@@ -1,29 +1,7 @@
 {
- "captured_at": "2026-12-28T19:07:16.441507+09:00",
+ "captured_at": "2026-12-29T08:02:42.967138+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "USD|Revised UoM Consumer Sentiment|2026-12-19",
-   "time": "2026-12-19T00:00:00+09:00",
-   "country": "미국",
-   "title": "미시간대 소비자심리 (확정)",
-   "title_en": "Revised UoM Consumer Sentiment",
-   "impact": "보통",
-   "forecast": "55.8",
-   "previous": "55.7",
-   "actual": ""
-  },
-  {
-   "key": "USD|Revised UoM Inflation Expectations|2026-12-19",
-   "time": "2026-12-19T00:00:00+09:00",
-   "country": "미국",
-   "title": "수정 UoM Inflation Expectations",
-   "title_en": "Revised UoM Inflation Expectations",
-   "impact": "보통",
-   "forecast": "",
-   "previous": "3.5%",
-   "actual": ""
-  },
   {
    "key": "USD|CB Consumer Confidence|2026-12-23",
    "time": "2026-12-23T00:00:00+09:00",
@@ -152,6 +130,17 @@
    "title": "휴장 (공휴일)",
    "title_en": "Bank Holiday",
    "impact": "휴일",
+   "forecast": "",
+   "previous": "",
+   "actual": ""
+  },
+  {
+   "key": "USD|President Trump Speaks|2026-12-28",
+   "time": "2026-12-28T23:30:00+09:00",
+   "country": "미국",
+   "title": "대통령 트럼프 발언",
+   "title_en": "President Trump Speaks",
+   "impact": "보통",
    "forecast": "",
    "previous": "",
    "actual": ""
