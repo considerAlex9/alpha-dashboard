@@ -1,18 +1,7 @@
 {
- "captured_at": "2026-12-28T15:18:12.846083+09:00",
+ "captured_at": "2026-12-28T16:07:04.997345+09:00",
  "source": "Forex Factory 주간 일정",
  "events": [
-  {
-   "key": "JPY|BOJ Press Conference|2026-12-18",
-   "time": "2026-12-18T15:30:00+09:00",
-   "country": "일본",
-   "title": "일본은행 기자회견",
-   "title_en": "BOJ Press Conference",
-   "impact": "높음",
-   "forecast": "",
-   "previous": "",
-   "actual": ""
-  },
   {
    "key": "USD|Revised UoM Consumer Sentiment|2026-12-19",
    "time": "2026-12-19T00:00:00+09:00",
