@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-28T15:01:15.607653+09:00",
+ "captured_at": "2026-12-28T15:17:34.490199+09:00",
  "days": 60,
  "items": [
   {
@@ -61,6 +61,18 @@
    "date": "2026-12-28",
    "filer": "디아이",
    "rcept_no": "20261228800116"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-28",
+   "filer": "키움증권",
+   "rcept_no": "20261228000315"
   },
   {
    "code": "039490",
@@ -3637,30 +3649,6 @@
    "date": "2026-12-02",
    "filer": "키움증권",
    "rcept_no": "20261202000228"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "투자설명서(일괄신고)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-02",
-   "filer": "키움증권",
-   "rcept_no": "20261202000203"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합사채-주가연계파생결합사채)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-02",
-   "filer": "키움증권",
-   "rcept_no": "20261202000197"
   },
   {
    "code": "005935",
