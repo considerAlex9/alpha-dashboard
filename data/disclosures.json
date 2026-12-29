@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-29T10:41:14.154091+09:00",
+ "captured_at": "2026-12-29T10:51:28.504774+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-29",
+   "filer": "박성열",
+   "rcept_no": "20261229000121"
+  },
   {
    "code": "095340",
    "name": "ISC",
