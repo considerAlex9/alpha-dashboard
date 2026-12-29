@@ -1,7 +1,55 @@
 {
- "captured_at": "2026-12-29T16:32:52.710447+09:00",
+ "captured_at": "2026-12-29T19:02:48.502492+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "122640",
+   "name": "예스티",
+   "side": "short",
+   "title": "[기재정정]단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-29",
+   "filer": "예스티",
+   "rcept_no": "20261229900994"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "유형자산취득결정(종속회사의주요경영사항)",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-29",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261229801087"
+  },
+  {
+   "code": "207940",
+   "name": "삼성바이오로직스",
+   "side": "long",
+   "title": "단일판매ㆍ공급계약체결",
+   "category": "계약·수주",
+   "important": true,
+   "correction": false,
+   "date": "2026-12-29",
+   "filer": "삼성바이오로직스",
+   "rcept_no": "20261229800836"
+  },
+  {
+   "code": "042660",
+   "name": "한화오션",
+   "side": "short",
+   "title": "[기재정정]생산중단",
+   "category": "주요 경영사항",
+   "important": true,
+   "correction": true,
+   "date": "2026-12-29",
+   "filer": "한화오션",
+   "rcept_no": "20261229800819"
+  },
   {
    "code": "003160",
    "name": "디아이",
@@ -13,6 +61,30 @@
    "date": "2026-12-29",
    "filer": "디아이",
    "rcept_no": "20261229800199"
+  },
+  {
+   "code": "375500",
+   "name": "DL이앤씨",
+   "side": "short",
+   "title": "특수관계인과의내부거래",
+   "category": "기타",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-29",
+   "filer": "DL이앤씨",
+   "rcept_no": "20261229000770"
+  },
+  {
+   "code": "039490",
+   "name": "키움증권",
+   "side": "short",
+   "title": "증권발행실적보고서",
+   "category": "증권 발행 서류",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-29",
+   "filer": "키움증권",
+   "rcept_no": "20261229000650"
   },
   {
    "code": "039490",
@@ -3613,18 +3685,6 @@
    "date": "2026-12-03",
    "filer": "키움증권",
    "rcept_no": "20261203000150"
-  },
-  {
-   "code": "039490",
-   "name": "키움증권",
-   "side": "short",
-   "title": "일괄신고추가서류(파생결합증권-주가연계증권)",
-   "category": "증권 발행 서류",
-   "important": false,
-   "correction": false,
-   "date": "2026-12-03",
-   "filer": "키움증권",
-   "rcept_no": "20261203000129"
   },
   {
    "code": "042660",
