@@ -1,7 +1,19 @@
 {
- "captured_at": "2026-12-31T09:00:30.220775+09:00",
+ "captured_at": "2026-12-31T09:16:39.507229+09:00",
  "days": 60,
  "items": [
+  {
+   "code": "005935",
+   "name": "삼성전자우",
+   "side": "long",
+   "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+   "category": "지분 변동",
+   "important": false,
+   "correction": false,
+   "date": "2026-12-31",
+   "filer": "박순철",
+   "rcept_no": "20261231000024"
+  },
   {
    "code": "122640",
    "name": "예스티",
@@ -6721,18 +6733,6 @@
    "date": "2026-11-13",
    "filer": "삼성전자",
    "rcept_no": "20261113001338"
-  },
-  {
-   "code": "005935",
-   "name": "삼성전자우",
-   "side": "long",
-   "title": "동일인등출자계열회사와의상품ㆍ용역거래변경",
-   "category": "기타",
-   "important": false,
-   "correction": false,
-   "date": "2026-11-13",
-   "filer": "삼성전자",
-   "rcept_no": "20261113001302"
   },
   {
    "code": "035420",
